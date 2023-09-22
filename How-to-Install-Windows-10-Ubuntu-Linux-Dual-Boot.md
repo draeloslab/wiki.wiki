@@ -1,6 +1,6 @@
 The steps shown before come from this [tutorial](https://itsfoss.com/install-windows-after-ubuntu-dual-boot/).
 
-## Prerequisite
+## Prerequisites
 * A bootable Windows 10 USB stick (of at least 8 GB in size)
 * A computer with Ubuntu already installed
 
