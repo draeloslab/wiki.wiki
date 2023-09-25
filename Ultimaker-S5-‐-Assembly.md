@@ -1,4 +1,4 @@
-Followed the instructions using this [tutorial](https://www.createeducation.com/wp-content/uploads/2019/02/UM140119-UMS5-Manual-V17-V12b.pdf) for setup of the printer and this [tutorial](https://support.makerbot.com/s/article/1667412717074) for assembly of the air manager.
+Followed the instructions using this [assembly tutorial](https://www.createeducation.com/wp-content/uploads/2019/02/UM140119-UMS5-Manual-V17-V12b.pdf) for setup of the printer and this [Air Manager tutorial](https://support.makerbot.com/s/article/1667412717074) for assembly of the air manager.
 
 # Setup and Assembly
 ## Unboxing
@@ -149,5 +149,5 @@ matches the configuration on your Ultimaker S
 5. Place the USB stick in the USB port on Ultimaker S5
 6. Go to the Status overview menu and select the file you want to print
 
-For more information about how to use Cura or to print follow this [tutorial](https://www.createeducation.com/wp-content/uploads/2019/02/UM140119-UMS5-Manual-V17-V12b.pdf)
+For more information about how to use Cura and print, or maintenance and upkeep of the printer follow this [tutorial](https://www.createeducation.com/wp-content/uploads/2019/02/UM140119-UMS5-Manual-V17-V12b.pdf)
 
