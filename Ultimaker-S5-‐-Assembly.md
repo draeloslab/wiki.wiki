@@ -46,7 +46,8 @@ The Ultimaker S5 uses two print cores in the print head (which are interchangeab
 * Type AA: for printing materials and Ultimaker Breakaway material
 * Type BB: for printing water-soluble support material
 * Type CC: for printing composite material
-(Note: A material-print core compatibility table can be found in [Material Compatibility](#material-compatibility)
+(Note: A material-print core compatibility table can be found in [Material Compatibility](#material-compatibility))
+
 Each Ultimaker S5 comes with two print cores AA 0.4 (of which one is already installed in print head slot 1) and one print core BB 0.4.
 
 #### Install the second print core
