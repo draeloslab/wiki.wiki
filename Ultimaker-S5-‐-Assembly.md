@@ -151,3 +151,5 @@ matches the configuration on your Ultimaker S
 
 For more information about how to use Cura and print, or maintenance and upkeep of the printer follow this [tutorial](https://www.createeducation.com/wp-content/uploads/2019/02/UM140119-UMS5-Manual-V17-V12b.pdf)
 
+Happy printing :)
+
