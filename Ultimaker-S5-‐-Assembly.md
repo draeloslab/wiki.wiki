@@ -82,7 +82,7 @@ Material 2 is loaded first because this is the material that must be placed clos
 1. Place the spool with **material 2** (PVA) onto the spool holder and select _Confirm_ (Note: Make sure the end of the material points in a clockwise direction, so that the material can enter feeder 2 from the bottom)
 2. Wait until the printer detects the material and _Confirm_
 (Note: when using a third-party material, you will have to select the material type manually)
-3. Insert the end of the material into the feeder and gently push it until the feeder grips it (Note: the instruction manually says that you should push it in until the material is visible in the Bowden tube, but this is not necessary. Don't try to force the material in - do it until you feel resistance_
+3. Insert the end of the material into the feeder and gently push it until the feeder grips it (Note: the instruction manually says that you should push it in until the material is visible in the Bowden tube, but this is not necessary. Don't try to force the material in - do it until you feel resistance
 4. Select _Confirm_ and wait for the printer to heat up print core 2 and load the material into the print head
 5. _Confirm_ only when the new material extrudes consistently from print core 2
 6. Wait a moment for print core 2 to cool down
