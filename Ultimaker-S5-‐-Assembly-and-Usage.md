@@ -75,6 +75,7 @@ The Air Manager comes in reusable, durable packaging, specially designed to prot
 #### Confirming the installation
 Now that the installation of the Air Manager is finished, turn on the Ultimaker S5 using the power switch on the back. When the printer boots up, it will show a prompt confirming the installation.
 
+<a id="load-materials"></a>
 ### Load materials
 Note: It is recommended to use the spools of Tough PLA and PVA that come with the Ultimaker S5 for first-time use.
 #### Load material 2
@@ -123,7 +124,7 @@ be used for water-soluble support material (PVA).
 The Ultimaker S5 supports all Ultimaker materials that are currently available, of which most can be printed with the
 0.25, 0.4, and 0.8 mm print core sizes. The overview below shows you which material is compatible with which print
 core size. This compatibility table is based on single-extrusion prints and does not include the print core CC Red 0.6 as
-this print core is not used for Ultimaker materials.
+this print core is not used for Ultimaker materials. If you need to swap out materials, please look at the [Load Materials](#load-materials) section.
 
 <img width="923" alt="Screenshot 2023-09-25 at 12 45 23 PM" src="https://github.com/draeloslab/wiki/assets/103206634/782faf03-367e-4964-a444-ccf64d4c803e">
 
