@@ -87,6 +87,7 @@ Material 2 is loaded first because this is the material that must be placed clos
 4. Select _Confirm_ and wait for the printer to heat up print core 2 and load the material into the print head
 5. _Confirm_ only when the new material extrudes consistently from print core 2
 6. Wait a moment for print core 2 to cool down
+For more information on how to remove the PVA supports, please refer to [Dissolve PVA](#dissolve-pva)
 
 #### Load material 1
 Material 1 will be put on the material guide first before placing it on the spool holder to avoid the tangling of the two materials during print. Select Material 2 from the list shown on the touchscreen, select _Start_, and then follow the instructions.
@@ -128,6 +129,10 @@ this print core is not used for Ultimaker materials. If you need to swap out mat
 
 <img width="923" alt="Screenshot 2023-09-25 at 12 45 23 PM" src="https://github.com/draeloslab/wiki/assets/103206634/782faf03-367e-4964-a444-ccf64d4c803e">
 
+<a id="dissolve-pva"></a>
+## Dissolve PVA support
+Follow this [tutorial](https://support.makerbot.com/s/article/1667410781980) on how to dissolve the PVA supports in a water bath.
+
 ## Print with Cura Connect
 1. Connect your Ultimaker S5 to a network (if not done yet) via Wi-Fi or Ethernet:
     * Wi-Fi: See [Network installation and firmware update](#network) for more information
@@ -141,7 +146,8 @@ to a router or modem
 7. Press _Print_ over a network to start the print
 
 ## Print with USB 
-So far, this is what we have to use
+_So far, this is what we have to use_
+(Note: Even if you have your own print file, please still follow these instructions and use the Ultimaker Curu interface)
 1. Place the USB stick in your computer
 2. Slice your 3D model in Ultimaker Cura. Ensure that the material and print core configuration in Ultimaker Cura
 matches the configuration on your Ultimaker S
