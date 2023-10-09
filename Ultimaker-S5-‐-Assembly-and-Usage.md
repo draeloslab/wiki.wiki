@@ -117,12 +117,15 @@ To connect your Ultimaker S5 to a wireless network, you will need a computer/sma
 ## Install Ultimaker Cura 
 After successfully setting up the printer, please install [Ultimaker Cura](http://www.ultimaker.com/software)
 
+Before you print, make sure to put a thin layer of glue on the glass plate where your print will form. This will help with adhesion.
+
 ### Quick Cura Tips
-- When setting up the printer on Cura, make sure to select the correct filaments for each nozzle. Currently nozzle 1 is tough PVA (AA 0.4) and nozzle 2 is PVA (BB 0.4)
+- When setting up the printer on Cura, make sure to select the correct filaments for each nozzle. Currently, nozzle 1 is tough PVA (AA 0.4) and nozzle 2 is PVA (BB 0.4)
 - When choosing print settings aim to print at a resolution between 0.2-0.3 (the larger the faster but thicker lines)
 - Infill density at 20% and Triangles is good for most cases, only go higher for a functional print that will need to sustain loads
 - When selecting adhesion always select skirt, but if the print is skinny and likely to fall over then select brim and extruder 2
 - You won't need to use supports if nowhere on the model is highlighted in red. If you do need supports make sure to print with extruder 2
+(Note: If you change any of the filaments, you need to recalibrate XY offsets)
 
 <a id="material-compatibility"></a>
 ## Material Compatibility
