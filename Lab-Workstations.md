@@ -3,5 +3,5 @@
 |Name  |Specs                                                         |Current User(s)                    |Location|
 |------|--------------------------------------------------------------|-----------------------------------|-----------|
 |Tycho |Memory: 128 GiB <br> Storage: 10 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 3060 Ti |Jonathan (primary), Wenzhuo, Anjali|Building 25, Room # 1603|
-|Eros |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 3060 Ti  |Rio (primary), Jake, Ying                |Building 25, Room # 1603|
+|Eros |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti  |Rio (primary), Jake, Ying                |Building 25, Room # 1603|
 |Ceres |Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 3060 Ti|Sachin (primary), Jonathan, Anjali| Building 25, Room # 1613|
