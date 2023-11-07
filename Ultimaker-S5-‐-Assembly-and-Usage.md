@@ -143,6 +143,9 @@ this print core is not used for Ultimaker materials. If you need to swap out mat
 ## Dissolve PVA support
 Follow this [tutorial](https://support.makerbot.com/s/article/1667410781980) on how to dissolve the PVA supports in a water bath.
 
+## Jammed filament
+Follow this [guide](https://support.makerbot.com/s/article/1667337897165) on how to fix any clogged nozzles. On the touch screen go to maintenance-->clean heads
+
 ## Print with Cura Connect
 1. Connect your Ultimaker S5 to a network (if not done yet) via Wi-Fi or Ethernet:
     * Wi-Fi: See [Network installation and firmware update](#network) for more information
