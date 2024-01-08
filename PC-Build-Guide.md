@@ -12,16 +12,16 @@ Then unbox the case and remove the front and back screen pieces.
 * Try to not _actually_ touch the motherboard (to prevent our greasy hands from touching it)
 * Remove all of the plastic coverings before placing the motherboard inside the case (this will be true for every component we install)
 * Check the orientation of the motherboard and confirm that the standoffs match that of the motherboard and align them
-* Screw in and install the motherboard (non-circular pattern)
+* Screw in and install the motherboard. First tighten the screws finger-tight, and then tighten them in a non-circular pattern (like tightening [lug nuts](https://www.google.com/search?q=lug+nut+tightening+sequence).)
 
 ## 2. Installing CPU, Cooler, and Radiator
 ### 2.1 Installing CPU
 Installing the CPU can be scary because it requires a lot of force which can be quite intimidating
-* Remove the cover on the motherboard that is just there for transport purposes
+* Remove the cover on the CPU portion of the motherboard (it's just there for transport purposes)
 * Align the CPU to the motherboard (there should be a little arrow on both the motherboard and CPU to help with orientation)
-* Pick it up by the top (try not the bend the pins)
-* Place it in (if it doesn't fit, don't force it)
-* Give it a little nudge to make sure that it's staying put
+    * Pick the CPU up by the top (try not the bend the pins)
+    * Place the CPU in (if it doesn't fit, don't force it)
+    * Give the CPU a little nudge to make sure that it's staying put
 * Close the cover and push (you should hear a little squeak confirming that it is tight and snug)
 
 ### 2.2 Installing Cooler and Radiator 
@@ -49,7 +49,7 @@ Installing the CPU can be scary because it requires a lot of force which can be 
 * The motherboard instruction guide will also assist in where to place and connect the GPU to the motherboard (so you'll need to toggle between those two instruction guides to install it)
 
 ## 6. Installing Power Supply
-* Once confirming that the components installed so far are secure, flip the computer onto its other side to reveal the back (where the wires are)
+* After confirming that the components installed so far are secure, flip the computer onto its other side to reveal the back (where the wires are)
 * Once you figure out the proper orientation of the power supply, you should just be able to slide it in 
 * Make sure the holes are aligned and then screw it in
 * Flip the computer back over and start plugging things into the power supply
