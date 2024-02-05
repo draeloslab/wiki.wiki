@@ -32,7 +32,7 @@ Here's an example to what your `config` file might look like:
 Host *github.com
   IdentityFile /Users/jonathangould/.ssh/personal_github_keypair
 
-# this section lets me type `ssh brontes` instead of `ssh jgould@10.65.20.147:22 -i ~/.ssh/jonathanslaptop_to_brontes`
+# this section lets you type `ssh brontes` instead of `ssh jgould@10.65.20.147:22 -i ~/.ssh/jonathanslaptop_to_brontes`
 Host brontes
   hostname 10.65.20.147 # update this with hostname -I
   user jgould
