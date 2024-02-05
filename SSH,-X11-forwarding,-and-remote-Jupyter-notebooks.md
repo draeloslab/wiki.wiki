@@ -45,7 +45,7 @@ To use X11 forwarding,
 ```bash
 (tycho) $ ssh brontes -X
 (brontes) $ # now we're on the remote server
-(brontes) $ xclock # this should make a clock appear on the client machine
+(brontes) $ xclock # this should make a clock appear on the client machine, tycho
 ```
 ## Jupyter Notebooks
 ```bash
