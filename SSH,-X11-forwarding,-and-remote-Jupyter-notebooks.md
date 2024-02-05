@@ -1,7 +1,23 @@
 # Setting up SSH
-TODO
+```
+sudo apt install openssh-server
+# sudo vim /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
+# sudo systemctl restart sshd.service
+hostname -I # gets the IP to connect to
+```
 ## Keys
-TODO
+```
+CLIENT="jdglaptop"
+REMOTE="brontes"
+EMAIL="jngould@umich.edu"
+USER="jgould"
+HOST="10.65.20.147"
+
+FILE="/Users/jonathangould/.ssh/${CLIENT}_to_${REMOTE}"
+ssh-keygen -t ed25519 -f $FILE -C $EMAIL
+cat $FILE.pub | ssh $USER@$HOST "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
+ssh $USER@$HOST -i $FILE
+```
 ## Configuring SSH
 You will mainly use two files to configure SSH.
 To configure system-wide settings (like enabling X11 or enabling password-only logins), edit `/etc/ssh/sshd_config` as root (after which you will often have to run `sudo systemctl restart sshd.service` to apply the changes.)
@@ -9,6 +25,13 @@ To configure user settings (like the default address, key file, or port for a ce
 # Applications on top of SSH
 TODO
 ## X11 forwarding (remote GUI)
-TODO
+To use X11 forwarding, 
+```
+ssh user@10.65.20.147 -X
+$ # (on the remote server)
+$ xclock
+```
 ## Jupyter Notebooks
-TODO
+```
+jupyter lab --notebook-dir="~" --ip 0.0.0.0 # --certfile mycert.pem --keyfile mykey.key
+```
