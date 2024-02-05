@@ -1,10 +1,10 @@
 # Setting up SSH
 ```bash
 # on server (you usually only need to do this once)
-sudo apt install openssh-server
-# sudo vim /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
-# sudo systemctl restart sshd.service
-hostname -I # gets the IP to connect to
+sudo apt install openssh-server # this installs and starts the ssh daemon
+sudo nano /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
+sudo systemctl restart sshd.service # this ensures the changes get made
+hostname -I # gets the IP for your client to connect to
 ```
 ## Keys
 ```bash
