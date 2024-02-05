@@ -1,5 +1,5 @@
 # Setting up SSH
-```
+```bash
 # on server
 sudo apt install openssh-server
 # sudo vim /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
@@ -7,7 +7,7 @@ sudo apt install openssh-server
 hostname -I # gets the IP to connect to
 ```
 ## Keys
-```
+```bash
 # on client
 CLIENT="jdglaptop"
 REMOTE="brontes"
@@ -38,13 +38,13 @@ Host brontes
 # Applications on top of SSH
 ## X11 forwarding (remote GUI)
 To use X11 forwarding, 
-```
+```bash
 ssh brontes -X
 $ # (on the remote server)
 $ xclock
 ```
 ## Jupyter Notebooks
-```
+```bash
 # on remote server
 jupyter lab --notebook-dir="~" --ip 0.0.0.0 # --certfile mycert.pem --keyfile mykey.key
 ```
