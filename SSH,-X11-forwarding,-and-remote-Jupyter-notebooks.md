@@ -43,9 +43,9 @@ Host brontes
 ## X11 forwarding (remote GUI)
 To use X11 forwarding, 
 ```bash
-ssh brontes -X
-$ # (on the remote server)
-$ xclock
+(tycho) $ ssh brontes -X
+(brontes) $ # now we're on the remote server
+(brontes) $ xclock # this should make a clock appear on the client machine
 ```
 ## Jupyter Notebooks
 ```bash
