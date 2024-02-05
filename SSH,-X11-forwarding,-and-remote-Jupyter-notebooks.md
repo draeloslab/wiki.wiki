@@ -1,6 +1,6 @@
 # Setting up SSH
 ```bash
-# on server
+# on server (you usually only need to do this once)
 sudo apt install openssh-server
 # sudo vim /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
 # sudo systemctl restart sshd.service
@@ -8,14 +8,14 @@ hostname -I # gets the IP to connect to
 ```
 ## Keys
 ```bash
-# on client
-CLIENT="jdglaptop"
+# on client (you need to do this each time you connect to a server with a new client)
+CLIENT="jonathanslaptop"
 REMOTE="brontes"
 EMAIL="jngould@umich.edu"
 USER="jgould"
 HOST="10.65.20.147"
 
-FILE="/Users/jonathangould/.ssh/${CLIENT}_to_${REMOTE}"
+FILE="${HOME}/.ssh/${CLIENT}_to_${REMOTE}"
 ssh-keygen -t ed25519 -f $FILE -C $EMAIL
 cat $FILE.pub | ssh $USER@$HOST "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
 ssh $USER@$HOST -i $FILE
@@ -25,15 +25,19 @@ You will mainly use two files to configure SSH.
 To configure system-wide settings (like enabling X11 or enabling password-only logins), edit `/etc/ssh/sshd_config` as root (after which you will often have to run `sudo systemctl restart sshd.service` to apply the changes.)
 To configure user settings (like the default address, key file, or port for a certain server), you'll probably use `~/.ssh/config`.
 
+Here's an example to what your `config` file might look like:
+
 ```
+# this sections lets me authenticate with github automatically
 Host *github.com
   IdentityFile /Users/jonathangould/.ssh/personal_github_keypair
 
+# this section lets me type `ssh brontes` instead of `ssh jgould@10.65.20.147:22 -i ~/.ssh/jonathanslaptop_to_brontes`
 Host brontes
-  hostname 10.65.20.147
+  hostname 10.65.20.147 # update this with hostname -I
   user jgould
-  IdentityFile ~/.ssh/jdglaptop_to_brontes
-  port 22
+  IdentityFile ~/.ssh/jonathanslaptop_to_brontes
+  port 22 # 22 is the default port, making this line redundant
 ```
 # Applications on top of SSH
 ## X11 forwarding (remote GUI)
@@ -45,6 +49,6 @@ $ xclock
 ```
 ## Jupyter Notebooks
 ```bash
-# on remote server
-jupyter lab --notebook-dir="~" --ip 0.0.0.0 # --certfile mycert.pem --keyfile mykey.key
+# on client (haven't tested this one yet)
+ssh brontes -L 1234:localhost:1234 "conda activate bubblewrap && jupyter notebook --no-browser --port 1234"
 ```
