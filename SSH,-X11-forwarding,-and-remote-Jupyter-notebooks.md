@@ -2,6 +2,8 @@
 ```bash
 # on server (you usually only need to do this once)
 sudo apt install openssh-server # this installs and starts the ssh daemon
+
+# these steps are optional
 sudo nano /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
 sudo systemctl restart sshd.service # this ensures the changes get made
 hostname -I # gets the IP for your client to connect to
@@ -49,6 +51,7 @@ To use X11 forwarding,
 ```
 ## Jupyter Notebooks
 ```bash
-# on client (haven't tested this one yet)
-ssh brontes -L 1234:localhost:1234 "conda activate bubblewrap && jupyter notebook --no-browser --port 1234"
+# on client
+(tycho) $ ssh brontes -L 1234:localhost:1234 "jupyter lab --no-browser --port 1234"
+# follow one of the links under the "Or copy and paste one of these URLs:" output in the jupyter server
 ```
