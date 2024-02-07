@@ -51,9 +51,15 @@ To use X11 forwarding,
 (brontes) $ xclock # this should make a clock appear on the client machine, tycho
 ```
 ## Jupyter Notebooks
+Secure way:
 ```bash
 # on client
 (tycho) $ ssh brontes -L 1234:localhost:1234
 (brontes) $ jupyter lab --no-browser --port 1234
 # follow one of the links under the "Or copy and paste one of these URLs:" output in the jupyter server
+```
+Unsecure way:
+```bash
+(brontes) $ jupyter lab --no-browser --port 1234 --ip=0.0.0.0 # you could run this over ssh or just walk over
+# on tycho go to the url "http://${BRONTES_IP}:1234/lab?token=${TOKEN}"
 ```
