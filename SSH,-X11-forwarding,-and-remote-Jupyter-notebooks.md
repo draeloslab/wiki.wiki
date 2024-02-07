@@ -11,7 +11,7 @@ hostname -I # gets the IP for your client to connect to
 ## Keys
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
-# (`C-x e` and `fc` can help edit multiline commands)
+# (`C-x C-e` and `fc` can help edit multiline commands)
 CLIENT="jonathanslaptop"
 REMOTE="brontes"
 EMAIL="jngould@umich.edu"
