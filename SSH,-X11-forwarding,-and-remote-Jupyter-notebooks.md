@@ -53,7 +53,7 @@ To use X11 forwarding,
 ## Jupyter Notebooks
 Secure way:
 ```bash
-# on client
+# on the client (tycho)
 (tycho) $ ssh brontes -L 1234:localhost:1234
 (brontes) $ jupyter lab --no-browser --port 1234
 # follow one of the links under the "Or copy and paste one of these URLs:" output in the jupyter server
