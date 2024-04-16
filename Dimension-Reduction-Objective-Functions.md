@@ -1,14 +1,16 @@
-These dimensionality reduction methods reduce to (sequential) projection pursuit where we try to maximize the following objectives over the unit vectors $\mathbf{w}$ and $\mathbf{v}$. $\mathbf{X}$ and $\mathbf{Y}$ are matrices of data (where rows correspond to samples).
+These dimensionality reduction methods reduce to (sequential) projection pursuit where we try to maximize the following objectives over the unit vectors $\mathbf{w}$ and $\mathbf{v}$. $\mathbf{X}$ and $\mathbf{Y}$ are matrices of data (where rows correspond to samples). In the probabilistic section, $\mathbf{z}_i \sim \mathcal{N}(\mathbf{0}, \mathbf{I})$, and the sub-variables (like $\mathbf{z}^x_i$) are disjoint slices of $\mathbf{z}_i$ (so $\mathbf{z}_i = {({\mathbf{z}_i^x} ^\top, {\mathbf{z}_i^s}^\top, {\mathbf{z}_i^y}^\top)}^\top $).
 
-|name | objective function| alternate form|
-|---|:---:|:---:|
-| PLS | $\text{Cov}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange} Yv}) $ | $\text{Var}(\mathbf{\color{teal} Xw}) \cdot \text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv})$  |
-| CCA | $\text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) $ | $\cancel{\text{Var}(\mathbf{\color{teal} Xw})} \cdot \text{Corr}^2(\mathbf{\color{teal}Xw}, \mathbf{\color{orange}Yv}) \cdot \cancel{\text{Var}(\mathbf{\color{orange}Yv})}$ |
-| RRR | $\text{Cov}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv}) $ | $\cancel{ \text{Var}(\mathbf{ \color{teal} Xw}) } \cdot \text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv})$  |
-| PCA | $\text{Var}(\mathbf{ \color{teal} Xw})$| $\text{Var}( \mathbf{\color{teal}Xw}) \cdot \cancel{\text{Corr}^2(\mathbf{ \color{teal}Xw}, \mathbf{ \color{orange}Yv})} \cdot \cancel{\text{Var}(\mathbf{\color{orange} Yv})}$ |
-| ICA | $\text{Non-Normal}(\mathbf{Xv})$ |   |
+|name | objective function| alternate form| example generative model [1] |
+|---|:---:|:---:|:---:|
+| Partial Least Squares | $\text{Cov}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange} Yv}) $ | $\text{Var}(\mathbf{\color{teal} Xw}) \cdot \text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv})$  | $p(\mathbf{x}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{B}_x\mathbf{z}^s_i + \mathbf{W}_x\mathbf{z}^x_i +\boldsymbol{\mu}_x, \sigma^2 \mathbf{I})$ <br> $p(\mathbf{y}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{B}_y\mathbf{z}^s_i +\boldsymbol{\mu}_y, \sigma^2 \mathbf{I})$ <br> (or possibly same as CCA?)|
+| Canonical Correlation Analysis | $\text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) $ | $\cancel{\text{Var}(\mathbf{\color{teal} Xw})} \cdot \text{Corr}^2(\mathbf{\color{teal}Xw}, \mathbf{\color{orange}Yv}) \cdot \cancel{\text{Var}(\mathbf{\color{orange}Yv})}$ | $p(\mathbf{x}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{B}_x\mathbf{z}^s_i + \mathbf{W}_x\mathbf{z}^x_i +\boldsymbol{\mu}_x, \sigma^2 \mathbf{I})$ <br> $p(\mathbf{y}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{B}_y\mathbf{z}^s_i + \mathbf{W}_y\mathbf{z}^y_i +\boldsymbol{\mu}_y, \sigma^2 \mathbf{I})$  |
+| Reduced Rank Regression | $\text{Cov}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv}) $ | $\cancel{ \text{Var}(\mathbf{ \color{teal} Xw}) } \cdot \text{Corr}^2(\mathbf{\color{teal} Xw}, \mathbf{\color{orange}Yv}) \cdot \text{Var}(\mathbf{\color{orange}Yv})$  | |
+| Principal Component Analysis | $\text{Var}(\mathbf{ \color{teal} Xw})$| $\text{Var}( \mathbf{\color{teal}Xw}) \cdot \cancel{\text{Corr}^2(\mathbf{ \color{teal}Xw}, \mathbf{ \color{orange}Yv})} \cdot \cancel{\text{Var}(\mathbf{\color{orange} Yv})}$ | $p(\mathbf{x}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{Wz}_i^x +\boldsymbol{\mu}, \sigma \mathbf{I})$ |
+|Factor Analysis||| $p(\mathbf{x}_i \mid \mathbf{z}_i, \boldsymbol{\theta})= \mathcal{N}(\mathbf{Wz}_i^x +\boldsymbol{\mu}, \text{diag}(\psi))$ |
+| Independent Component Analysis | $\text{Non-Normal}(\mathbf{Xw})$ |   | |
 
-I got this table from [this](https://stats.stackexchange.com/a/206883) stackoverflow post, and there's a great table comparison [at the end of this book chapter](https://www.ofai.at/~roman.rosipal/Papers/eig_book04.pdf?#page=36) [1]. 
+I got this table from [this](https://stats.stackexchange.com/a/206883) stackoverflow post, and there's a great table comparison [at the end of this book chapter](https://www.ofai.at/~roman.rosipal/Papers/eig_book04.pdf?#page=36) [2]. Note that the objective function columns aren't maximum likelihood estimators for the generative model columns; in fact, I'm not 100% sure they even match when noise is zero, but I wanted to have the comparisons in one place. 
 
+[1]: Murphy, Kevin P. Machine learning: a probabilistic perspective. Chapter 12.
 
-[1]: De Bie, Tij, et al. Eigenproblems in pattern recognition. https://doi.org/10.1007/3-540-28247-5_5
+[2]: De Bie, Tij, et al. Eigenproblems in pattern recognition. https://doi.org/10.1007/3-540-28247-5_5
