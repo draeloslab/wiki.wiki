@@ -7,4 +7,4 @@ My LINC--U-M's web-based learning and information center--offers learning and sa
 5. Critical Incident SECU-C10000
 
 You can find access to these training modules [here](https://its.umich.edu/enterprise/administrative-systems/training/my-linc-overview).
-If they're unavailable on MYLINC, try [Cornerstone Learning](https://hr.medicine.umich.edu/learning-development/training/cornerstone-learning-mandatories)
+If they're unavailable on MYLINC (specifically the Fire Safety and Critical Incident modules), try [Cornerstone Learning](https://hr.medicine.umich.edu/learning-development/training/cornerstone-learning-mandatories)
