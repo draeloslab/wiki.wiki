@@ -1,0 +1,101 @@
+# improv 
+
+## Download and Installation
+### Clone repositories
+#### For project-improv SSH: 
+```
+git clone git@github.com:project-improv/improv.git
+```
+#### For Naumann Lab improv SSH:
+```
+git clone git@github.com:Naumann-Lab/improv.git
+```
+#### For CaImAn SSH:
+```
+git clone git@github.com:project-improv/CaImAn.git
+```
+
+### Install Miniforge
+
+First, we need to install [`Miniforge`](https://github.com/conda-forge/miniforge) to have access to conda and mamba. Download the right Miniforge file for your OS, and then install using the terminal:
+```
+bash Miniforge3-$(uname)-$(uname -m).sh -u
+```
+Once, the installation process is complete, double check installation by checking the versions of conda and mamba
+```
+mamba --version # this will return both mamba and conda versions
+conda --version
+```
+If you run into the error that conda or mamba is not a found command, make sure that the path recognizes `Miniforge`
+```
+export PATH='/path/to/miniforge/bin:$PATH"
+```
+and replace '/path/to/miniforge/bin' with the correct path.
+
+### Set up environment
+Create an environment using either conda or mamba and specifiy a Python version of 3.10.
+```
+conda create -n improv python=3.10
+```
+Once created, double check creation by checking Python version
+```
+python --version
+```
+and check the environment's module list
+```
+conda list
+```
+If you do not see Python or pip in the module list, you may need to manually install those. 
+
+### Install improv modules into the environment
+```
+pip install build
+python -m build
+pip install -e .  # pip install --editable . 
+```
+
+## Running improv
+### Minimal Demo
+To check that improv has been installed correctly, you should test using the minimal demo.
+```
+improv run demos/minimal/minimal.yaml
+```
+You should see the improv GUI pop up, where you can use the commands `setup`, `run`, `stop`, and `quit`.
+
+Once, you have connected to `pandastim` and `CaImAn`:
+
+```
+cd improv/demos/live
+improv run gen_spots.py
+improv run live_spots.py
+```
+
+## Installing pandastim
+[`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
+
+### Installation
+```
+conda create -n pstim python=3.10
+conda activate pstim
+conda install numpy scipy matplotlib zeromq
+pip install panda3d zmq pandas qdarkstyle
+```
+Once you've activated your `pstim` environment and have installed the minimum required modules, install `pandastim`:
+```
+git clone https://github.com/Naumann-Lab/pandastim.git
+
+```
+To test the installation, try running one of the examples in your terminal
+```
+python pandastim/examples/open_loop.py
+```
+If you run into an issue where `pandastim` is an unknown module, you'll need to specify your `PYTHONPATH`:
+```
+export PYTHONPATH=$PYTHONPATH:/path/to/pandastim
+```
+
+You may also run into an error about the missing `opencv` module. Instead of installing `opencv`, you need to install `opencv-python-headless`
+```
+pip install opencv-python-headless
+```
+Running this example script, will generate a visual stimulus video.
