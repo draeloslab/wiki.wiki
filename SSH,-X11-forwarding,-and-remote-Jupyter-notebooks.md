@@ -1,17 +1,17 @@
 # Setting up SSH
 ```bash
-# on the remote server (you usually only need to do this once)
+# on the remote server (you usually only need to do this once per computer)
 sudo apt install openssh-server # this installs and starts the ssh daemon
 
 # these steps are optional
-sudo nano /etc/ssh/sshd_config # ensure "X11Forwarding Yes"
-sudo systemctl restart sshd.service # this ensures the changes get made
+sudo nano /etc/ssh/sshd_config # ensure "X11Forwarding Yes" (use any editor you like, nano is easy)
+sudo systemctl restart sshd.service # this ensures the changes you made are loaded
 hostname -I # gets the IP for your client to connect to
 ```
 ## Keys
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
-# (`C-x C-e` and `fc` can help edit multiline commands)
+# (pro tip: `C-x C-e` and `fc` can help edit multiline commands)
 CLIENT="jonathanslaptop"
 REMOTE="brontes"
 EMAIL="jngould@umich.edu"
@@ -37,7 +37,7 @@ Host *github.com
 
 # this section lets you type `ssh brontes` instead of `ssh jgould@10.65.20.147:22 -i ~/.ssh/jonathanslaptop_to_brontes`
 Host brontes
-  hostname 10.65.20.147 # update this with hostname -I on the remote server
+  hostname 10.65.20.147 # update this with the result of running `hostname -I` on the remote server
   user jgould
   IdentityFile ~/.ssh/jonathanslaptop_to_brontes
   port 22 # 22 is the default port, making this line redundant
