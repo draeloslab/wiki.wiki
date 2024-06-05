@@ -1,4 +1,4 @@
-# improv 
+[improv](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. 
 
 ## Download and Installation
 ### Clone repositories
