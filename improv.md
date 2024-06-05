@@ -1,4 +1,4 @@
-[improv](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. 
+[_improv_](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. 
 
 ## Download and Installation
 ### Clone repositories
@@ -6,7 +6,7 @@
 ```
 git clone git@github.com:project-improv/improv.git
 ```
-#### For Naumann Lab improv SSH:
+#### For Naumann Lab _improv_ SSH:
 ```
 git clone git@github.com:Naumann-Lab/improv.git
 ```
@@ -47,16 +47,16 @@ conda list
 ```
 If you do not see Python or pip in the module list, you may need to manually install those. 
 
-### Install improv modules into the environment
+### Install _improv_ modules into the environment
 ```
 pip install build
 python -m build
 pip install -e .  # pip install --editable . 
 ```
 
-## Running improv
+## Running _improv_
 ### Minimal Demo
-To check that improv has been installed correctly, you should test using the minimal demo.
+To check that _improv_ has been installed correctly, you should test using the minimal demo.
 ```
 improv run demos/minimal/minimal.yaml
 ```
