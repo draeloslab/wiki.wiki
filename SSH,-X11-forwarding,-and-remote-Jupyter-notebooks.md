@@ -1,10 +1,16 @@
-# Setting up SSH
+# Intro
+These are notes on how to set up SSH meant as a reference for someone who's done it before; they aren't meant as a guide.
+
+# Setting up SSH on a new host
 ```bash
 # on the remote server (you usually only need to do this once per computer)
 sudo apt install openssh-server # this installs and starts the ssh daemon
 
 # these steps are optional
-sudo nano /etc/ssh/sshd_config # ensure "X11Forwarding Yes" (use any editor you like, nano is easy)
+sudo nano /etc/ssh/sshd_config (use any editor you like, nano is easy)
+# PasswordAuthentication No
+# X11Forwarding Yes
+
 sudo systemctl restart sshd.service # this ensures the changes you made are loaded
 hostname -I # gets the IP for your client to connect to
 ```
@@ -51,9 +57,10 @@ To use X11 forwarding,
 (brontes) $ xclock # this should make a clock appear on the client machine, tycho
 ```
 ## Jupyter Notebooks
+Assume we're on tycho (the client) and want to connect to brontes (the server).
 Secure way:
 ```bash
-# on the client (tycho)
+# on the (tycho)
 (tycho) $ ssh brontes -L 1234:localhost:1234
 (brontes) $ jupyter lab --no-browser --port 1234
 # follow one of the links under the "Or copy and paste one of these URLs:" output in the jupyter server
