@@ -1,21 +1,21 @@
 [_improv_](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. 
 
-## Download and Installation
-### Clone repositories
-#### For project-improv SSH: 
+# Download and Installation
+## Clone repositories
+### For project-improv SSH: 
 ```
 git clone git@github.com:project-improv/improv.git
 ```
-#### For Naumann Lab _improv_ SSH:
+### For Naumann Lab _improv_ SSH:
 ```
 git clone git@github.com:Naumann-Lab/improv.git
 ```
-#### For CaImAn SSH:
+### For CaImAn SSH:
 ```
 git clone git@github.com:project-improv/CaImAn.git
 ```
 
-### Install Miniforge
+## Install Miniforge
 
 First, we need to install [`Miniforge`](https://github.com/conda-forge/miniforge) to have access to conda and mamba. Download the right Miniforge file for your OS, and then install using the terminal:
 ```
@@ -32,7 +32,7 @@ export PATH='/path/to/miniforge/bin:$PATH"
 ```
 and replace '/path/to/miniforge/bin' with the correct path.
 
-### Set up environment
+## Set up environment
 Create an environment using either conda or mamba and specifiy a Python version of 3.10.
 ```
 conda create -n improv python=3.10
@@ -47,15 +47,15 @@ conda list
 ```
 If you do not see Python or pip in the module list, you may need to manually install those. 
 
-### Install _improv_ modules into the environment
+## Install _improv_ modules into the environment
 ```
 pip install build
 python -m build
 pip install -e .  # pip install --editable . 
 ```
 
-## Running _improv_
-### Minimal Demo
+# Running _improv_
+## Minimal Demo
 To check that _improv_ has been installed correctly, you should test using the minimal demo.
 ```
 improv run demos/minimal/minimal.yaml
@@ -70,10 +70,10 @@ improv run gen_spots.py
 improv run live_spots.py
 ```
 
-## Installing pandastim
+# Installing pandastim
 [`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
 
-### Installation
+## Installation
 ```
 conda create -n pstim python=3.10
 conda activate pstim
