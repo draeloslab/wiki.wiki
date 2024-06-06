@@ -56,7 +56,22 @@ pip install -e .  # pip install --editable .
 
 # Running _improv_
 ## Minimal Demo
-To check that _improv_ has been installed correctly, you should test using the minimal demo.
+To check that _improv_ has been installed correctly, you should test using the minimal demo. The YAML file that we are using to define our experimental pipeline is organized:
+```
+actors:
+  Generator:
+    package: actors.sample_generator
+    class: Generator
+
+  Processor:
+    package: actors.sample_processor
+    class: Processor
+
+connections:
+  Generator.q_out: [Processor.q_in]
+```
+Here, this outlines which actors are needed and which respective class is called upon.
+To run this demo:
 ```
 improv run demos/minimal/minimal.yaml
 ```
@@ -69,6 +84,8 @@ cd improv/demos/live
 improv run gen_spots.py
 improv run live_spots.yaml
 ```
+
+_gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
 # Installing pandastim
 [`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
