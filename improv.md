@@ -33,9 +33,10 @@ export PATH='/path/to/miniforge/bin:$PATH"
 and replace '/path/to/miniforge/bin' with the correct path.
 
 ## Set up environment
-Create an environment using either conda or mamba and specifiy a Python version of 3.10.
+Create and activate an environment, called _improv_ using either conda or mamba and specifiy a Python version of 3.10.
 ```
 conda create -n improv python=3.10
+conda activate improv
 ```
 Once created, double check creation by checking Python version
 ```
