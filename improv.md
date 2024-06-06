@@ -83,7 +83,6 @@ pip install panda3d zmq pandas qdarkstyle
 Once you've activated your `pstim` environment and have installed the minimum required modules, install `pandastim`:
 ```
 git clone https://github.com/Naumann-Lab/pandastim.git
-
 ```
 To test the installation, try running one of the examples in your terminal
 ```
