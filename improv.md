@@ -4,7 +4,7 @@
 ## Clone repositories
 ### For Draelos Lab's project-improv SSH: 
 ```
-git@github.com:draeloslab/improv.git
+git clone git@github.com:draeloslab/improv.git
 ```
 ### For CaImAn SSH:
 ```
