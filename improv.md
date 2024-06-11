@@ -2,13 +2,9 @@
 
 # Download and Installation
 ## Clone repositories
-### For project-improv SSH: 
+### For Draelos Lab's project-improv SSH: 
 ```
-git clone git@github.com:project-improv/improv.git
-```
-### For Naumann Lab _improv_ SSH:
-```
-git clone git@github.com:Naumann-Lab/improv.git
+git@github.com:draeloslab/improv.git
 ```
 ### For CaImAn SSH:
 ```
