@@ -104,7 +104,8 @@ python pandastim/examples/open_loop.py
 ```
 If you run into an issue where `pandastim` is an unknown module, you'll need to specify your `PYTHONPATH`:
 ```
-export PYTHONPATH=$PYTHONPATH:/path/to/pandastim
+export PYTHONPATH=$PYTHONPATH:/path/to/pandastim   # for Ubuntu
+export PYTHONPATH="/path/to/pandastim:$PYTHONPATH" # for Mac
 ```
 When running this module, make sure that you find the correct path for default_params.json in __line 42__ in `stimuli/sitmulus.py`. You'll need to specify the correct path which is usually in `resources/params/default_params.json`. You might also need to add a `import logging` statement in the beginning.
 
