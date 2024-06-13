@@ -78,7 +78,7 @@ Once, you have connected to `pandastim` and `CaImAn`:
 
 ```
 cd improv/demos/live
-improv run gen_spots.py
+python gen_spots.py
 improv run live_spots.yaml
 ```
 
