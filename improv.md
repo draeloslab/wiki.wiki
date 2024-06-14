@@ -51,7 +51,7 @@ python -m build
 pip install -e .  # pip install --editable . 
 ```
 
-# Running _improv_
+# Running _improv_ Demos
 ## Minimal Demo
 To check that _improv_ has been installed correctly, you should test using the minimal demo. The YAML file that we are using to define our experimental pipeline is organized:
 ```
@@ -73,16 +73,6 @@ To run this demo:
 improv run demos/minimal/minimal.yaml
 ```
 You should see the improv GUI pop up, where you can use the commands `setup`, `run`, `stop`, and `quit`.
-
-Once, you have connected to `pandastim` and `CaImAn`:
-
-```
-cd improv/demos/live
-python gen_spots.py
-improv run live_spots.yaml
-```
-
-_gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
 # Installing pandastim
 [`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
@@ -114,3 +104,27 @@ You may also run into an error about the missing `opencv` module. Instead of ins
 pip install opencv-python-headless
 ```
 Running this example script, will generate a visual stimulus video.
+
+# Running an _improv_ experiment
+Once, you have activated your _improv_ environment, you'll need to install `pandastim` and `CaImAn`:
+```
+pip install -e . caiman
+
+# alternate way of doing this is:
+cd /path/to/caiman/
+pip install -e .
+```
+You'll do the same for `pandastim`. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
+```
+export PYTHONPATH:/path/to/improv:/path/to/caiman_or_pandastim
+```
+
+Then, you'll want to make sure that you're in the main _improv_ directory before running your experiment.
+```
+cd /path/to/improv/
+python demos/live/gen_spots.py
+improv run demos/live/live_spots.yaml
+```
+_gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
+
+If you run into weird errors, check the `global.log` file to read through the error logs. The log file will generate in your current working directory.
