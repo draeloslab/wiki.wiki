@@ -95,10 +95,10 @@ To run this demo:
 ```
 You should see the improv GUI pop up, where you can use the commands `setup`, `run`, `stop`, and `quit`.
 
-# Installing pandastim
+# Setting up pandastim
 [`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
 
-## Installation
+## Creating `pstim` environment
 ```
 conda create -n pstim python=3.10
 conda activate pstim
