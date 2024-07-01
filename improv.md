@@ -10,6 +10,10 @@ git clone git@github.com:draeloslab/improv.git
 ```
 git clone git@github.com:project-improv/CaImAn.git
 ```
+### For pandastim SSH:
+```
+git clone https://github.com/Naumann-Lab/pandastim.git
+```
 
 ## Install Miniforge
 
@@ -101,11 +105,7 @@ conda activate pstim
 conda install numpy scipy matplotlib zeromq
 pip install panda3d zmq pandas qdarkstyle
 ```
-Once you've activated your `pstim` environment and have installed the minimum required modules, install `pandastim`:
-```
-git clone https://github.com/Naumann-Lab/pandastim.git
-```
-To test the installation, try running one of the examples in your terminal
+Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal
 ```
 python pandastim/examples/open_loop.py
 ```
@@ -114,7 +114,7 @@ If you run into an issue where `pandastim` is an unknown module, you'll need to 
 export PYTHONPATH=$PYTHONPATH:/path/to/pandastim   # for Ubuntu
 export PYTHONPATH="/path/to/pandastim:$PYTHONPATH" # for Mac
 ```
-When running this module, make sure that you find the correct path for default_params.json in __line 42__ in `stimuli/sitmulus.py`. You'll need to specify the correct path which is usually in `resources/params/default_params.json`. You might also need to add a `import logging` statement in the beginning.
+When running this module, make sure that you find the correct path for default_params.json in __line 42__ in `stimuli/stimulus.py`. You'll need to specify the correct path which is usually in `resources/params/default_params.json`. You might also need to add a `import logging` statement in the beginning.
 
 Running this example script, will generate a visual stimulus video.
 
