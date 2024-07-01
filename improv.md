@@ -51,6 +51,23 @@ python -m build
 pip install -e .  # pip install --editable . 
 ```
 
+You'll probably need to pip install some extra modules as well: `opencv-python-headless`, `ipywidgets`, `ipython`, `scikit-image`, `scikit-learn`, `tqdm`, `pynwb`, `ipyparallel`, `holoviews`, `tensorflow`, `peakutils`, `pims`
+
+Also, make sure that the `numpy` version is > 2 (`numpy==1.26.4` is fine)
+
+Once you've done that, you'll need to install `pandastim` and `CaImAn`:
+```
+pip install -e . caiman
+
+# alternate way of doing this is:
+cd /path/to/caiman/
+pip install -e .
+```
+You'll do the same for `pandastim`. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
+```
+export PYTHONPATH:/path/to/improv:/path/to/caiman_or_pandastim
+```
+
 # Running _improv_ Demos
 ## Minimal Demo
 To check that _improv_ has been installed correctly, you should test using the minimal demo. The YAML file that we are using to define our experimental pipeline is organized:
@@ -99,27 +116,9 @@ export PYTHONPATH="/path/to/pandastim:$PYTHONPATH" # for Mac
 ```
 When running this module, make sure that you find the correct path for default_params.json in __line 42__ in `stimuli/sitmulus.py`. You'll need to specify the correct path which is usually in `resources/params/default_params.json`. You might also need to add a `import logging` statement in the beginning.
 
-You may also run into an error about the missing `opencv` module. Instead of installing `opencv`, you need to install `opencv-python-headless`
-```
-pip install opencv-python-headless
-```
 Running this example script, will generate a visual stimulus video.
 
 # Running an _improv_ experiment
-Once, you have activated your _improv_ environment, you'll need to install `pandastim` and `CaImAn`:
-```
-pip install -e . caiman
-
-# alternate way of doing this is:
-cd /path/to/caiman/
-pip install -e .
-```
-You'll do the same for `pandastim`. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
-```
-export PYTHONPATH:/path/to/improv:/path/to/caiman_or_pandastim
-```
-
-Then, you'll want to make sure that you're in the main _improv_ directory before running your experiment.
 ```
 cd /path/to/improv/
 python demos/live/gen_spots.py
@@ -127,4 +126,26 @@ improv run demos/live/live_spots.yaml
 ```
 _gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
-If you run into weird errors, check the `global.log` file to read through the error logs. The log file will generate in your current working directory.
+If you run into weird errors, check the `global.log` file to read through the error logs. The log file will generate in your current working directory. If you'd like to see the log file update in your terminal, open a new terminal window:
+```
+tail -f global.log
+```
+
+# Running _improv_ in tandem with pandastim
+To be able to run _improv_ with pandastim, you'll want to open 3 terminal windows. One for improv, the other for your global.log file, and one for pandastim. 
+
+As a reminder:
+### _improv_
+```
+(improv) improv cleanup # make sure that no processes are running
+(improv) improv run demos/live/live_spots.yaml
+```
+### global.log
+```
+tail -f global.log # make sure that your cwd is the improv directory
+```
+
+### pandastim
+```
+(pstim) python experiments/improv.py
+```
