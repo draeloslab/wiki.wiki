@@ -50,9 +50,9 @@ If you do not see Python or pip in the module list, you may need to manually ins
 
 ## Install _improv_ modules into the environment
 ```
-pip install build
-python -m build
-pip install -e .  # pip install --editable . 
+(improv) pip install build
+(improv) python -m build
+(improv) pip install -e .  # pip install --editable . 
 ```
 
 You'll probably need to pip install some extra modules as well: `opencv-python-headless`, `ipywidgets`, `ipython`, `scikit-image`, `scikit-learn`, `tqdm`, `pynwb`, `ipyparallel`, `holoviews`, `tensorflow`, `peakutils`, `pims`
@@ -61,11 +61,11 @@ Also, make sure that the `numpy` version is > 2 (`numpy==1.26.4` is fine)
 
 Once you've done that, you'll need to install `pandastim` and `CaImAn`:
 ```
-pip install -e . caiman
+(improv) pip install -e . caiman
 
 # alternate way of doing this is:
-cd /path/to/caiman/
-pip install -e .
+(improv) cd /path/to/caiman/
+(improv) pip install -e .
 ```
 You'll do the same for `pandastim`. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
 ```
@@ -91,7 +91,7 @@ connections:
 Here, this outlines which actors are needed and which respective class is called upon.
 To run this demo:
 ```
-improv run demos/minimal/minimal.yaml
+(improv) improv run demos/minimal/minimal.yaml
 ```
 You should see the improv GUI pop up, where you can use the commands `setup`, `run`, `stop`, and `quit`.
 
@@ -102,12 +102,12 @@ You should see the improv GUI pop up, where you can use the commands `setup`, `r
 ```
 conda create -n pstim python=3.10
 conda activate pstim
-conda install numpy scipy matplotlib zeromq
-pip install panda3d zmq pandas qdarkstyle
+(pstim) conda install numpy scipy matplotlib zeromq
+(pstim) pip install panda3d zmq pandas qdarkstyle
 ```
 Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal
 ```
-python pandastim/examples/open_loop.py
+(pstim) python pandastim/examples/open_loop.py
 ```
 If you run into an issue where `pandastim` is an unknown module, you'll need to specify your `PYTHONPATH`:
 ```
@@ -121,8 +121,8 @@ Running this example script, will generate a visual stimulus video.
 # Running an _improv_ experiment
 ```
 cd /path/to/improv/
-python demos/live/gen_spots.py
-improv run demos/live/live_spots.yaml
+(improv) python demos/live/gen_spots.py
+(improv) improv run demos/live/live_spots.yaml
 ```
 _gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
