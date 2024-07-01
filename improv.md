@@ -131,21 +131,20 @@ If you run into weird errors, check the `global.log` file to read through the er
 tail -f global.log
 ```
 
-# Running _improv_ in tandem with pandastim
+## Running _improv_ in tandem with pandastim
 To be able to run _improv_ with pandastim, you'll want to open 3 terminal windows. One for improv, the other for your global.log file, and one for pandastim. 
 
 As a reminder:
-### _improv_
+#### _improv_ Terminal Window
 ```
 (improv) improv cleanup # make sure that no processes are running
 (improv) improv run demos/live/live_spots.yaml
 ```
-### global.log
+#### `global.log` Terminal Window
 ```
 tail -f global.log # make sure that your cwd is the improv directory
 ```
-
-### pandastim
+#### pandastim Terminal Window
 ```
 (pstim) python experiments/improv.py
 ```
