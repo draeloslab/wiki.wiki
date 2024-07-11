@@ -7,7 +7,7 @@ These are notes on how to set up SSH meant as a reference for someone who's done
 sudo apt install openssh-server # this installs and starts the ssh daemon
 
 # these steps are optional
-sudo nano /etc/ssh/sshd_config (use any editor you like, nano is easy)
+sudo nano /etc/ssh/sshd_config # (use any editor you like, nano is easy)
 # PasswordAuthentication No
 # X11Forwarding Yes
 
