@@ -12,7 +12,7 @@ git clone git@github.com:project-improv/CaImAn.git
 ```
 ### For pandastim SSH:
 ```
-git clone https://github.com/Naumann-Lab/pandastim.git
+git clone git@github.com:draeloslab/pandastim.git
 ```
 
 ## Install Miniforge
