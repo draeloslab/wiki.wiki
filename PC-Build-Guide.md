@@ -49,6 +49,7 @@ Installing the CPU can be scary because it requires a lot of force which can be 
 * First, if the GPU comes with an "anti-sag" bracket you'll need to install that - this will give support to the GPU in the case 
    * Each GPU comes with its own set of brackets, so follow the instruction guide for installing the bracket (in our case, it was an L-shaped bracket)
 * The motherboard instruction guide will also assist in where to place and connect the GPU to the motherboard (so you'll need to toggle between those two instruction guides to install it)
+* Note that the GPU will probably take power from PCIe cables, not CPU cables (compare the "8 Pin EPS +12 Volt Power Cable Connector" and "6+2 Pin PCI Express (PCIe) Power Cable Connector" entries [here](https://www.moddiy.com/pages/Power-Supply-Connectors-and-Pinouts.html))
 
 ## 6. Installing Power Supply
 * After confirming that the components installed so far are secure, flip the computer onto its other side to reveal the back (where the wires are)
@@ -56,6 +57,7 @@ Installing the CPU can be scary because it requires a lot of force which can be 
 * Make sure the holes are aligned and then screw it in
 * Flip the computer back over and start plugging things into the power supply
 * The motherboard will have the connection guides so you'll have to toggle between those instruction guides again
+
 
 ## 7. Power on
 * Once you've triple -- no. -- quadruple-checked your connections, you can plug in the power supply.
