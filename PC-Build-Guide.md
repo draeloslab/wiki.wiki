@@ -13,6 +13,7 @@ Then unbox the case and remove the front and back screen pieces.
 * Remove all of the plastic coverings before placing the motherboard inside the case (this will be true for every component we install)
 * Check the orientation of the motherboard and confirm that the standoffs match that of the motherboard and align them
 * Screw in and install the motherboard. First tighten the screws finger-tight, and then tighten them in a non-circular pattern (like tightening [lug nuts](https://www.google.com/search?q=lug+nut+tightening+sequence).)
+* NOTE: Pretty much everything connects to the motherboard, so it's important that you read through this installation manual to understand which components/connections goes where.
 
 ## 2. Installing CPU, Cooler, and Radiator
 ### 2.1 Installing CPU
@@ -22,7 +23,7 @@ Installing the CPU can be scary because it requires a lot of force which can be 
     * Pick the CPU up by the top (try not the bend the pins)
     * Place the CPU in (if it doesn't fit, don't force it)
     * Give the CPU a little nudge to make sure that it's staying put
-* Close the cover and push (you should hear a little squeak confirming that it is tight and snug)
+* Close the cover and push (in some builds you can hear a little squeak confirming that it is tight and snug)
 
 ### 2.2 Installing Cooler and Radiator 
 * The cooler goes on top of the CPU and the radiator attaches to the cooler and then the fans
@@ -34,8 +35,9 @@ Installing the CPU can be scary because it requires a lot of force which can be 
 ## 3. Installing Memory
 * Depending on how many RAM cards you are using (2 in our case = 4 cards), check the motherboard configuration to see which slots to use
 * Do not touch the gold pins on the bottom
+* You'll need to unlock each side of the slide 
 * Slide it into the slots (exactly vertical) and then press in the middle to ensure the card is placed in
-* A little over will snap up and lock it in place when it is in (this is great confirmation)
+* The little lock will snap up and lock it in place when it is in (this is great confirmation)
 
 ## 4. Installing SSD Card
 * Follow the instruction guide on how to install it, as it will tell you specific details about the proper way to install a specific card
@@ -44,8 +46,8 @@ Installing the CPU can be scary because it requires a lot of force which can be 
 * Place the thermal paste plastic cover from the motherboard back on and then screw it back into place
 
 ## 5. Installing the GPU
-* First, install the "anti-sag" bracket - this will give support to the GPU in the case 
-* Each GPU comes with its own set of brackets, so follow the instruction guide for installing the bracket (in our case, it was an L-shaped bracket)
+* First, if the GPU comes with an "anti-sag" bracket you'll need to install that - this will give support to the GPU in the case 
+   * Each GPU comes with its own set of brackets, so follow the instruction guide for installing the bracket (in our case, it was an L-shaped bracket)
 * The motherboard instruction guide will also assist in where to place and connect the GPU to the motherboard (so you'll need to toggle between those two instruction guides to install it)
 
 ## 6. Installing Power Supply
