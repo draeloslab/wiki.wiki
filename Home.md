@@ -1,3 +1,24 @@
-Welcome to the Draelos Lab wiki!
+Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0ALmaRuxsjZFAUk9PVA?lfhs=2) is the link to the internal google drive.
 
-Internal Drive: https://drive.google.com/drive/folders/0ALmaRuxsjZFAUk9PVA?lfhs=2
+# Table of Pages
+**Safety**
+* [Lab Safety Training Modules](https://github.com/draeloslab/wiki/wiki/Lab-Safety-Training-Modules)
+
+**Computational**
+* [Lab Workstations](https://github.com/draeloslab/wiki/wiki/Lab-Workstations)
+* [How to create a bootable Ubuntu USB stick](https://github.com/draeloslab/wiki/wiki/How-to-create-a-bootable-Ubuntu-USB-stick)
+* [How to Install Windows 10 Ubuntu Linux Dual Boot](https://github.com/draeloslab/wiki/wiki/How-to-Install-Windows-10-Ubuntu-Linux-Dual-Boot)
+* [SSH, X11 forwarding, and remote Jupyter notebooks](https://github.com/draeloslab/wiki/wiki/SSH,-X11-forwarding,-and-remote-Jupyter-notebooks)
+* [Great lakes -- quick start](https://github.com/draeloslab/wiki/wiki/Great-Lakes-%E2%80%90%E2%80%90-quick-start)
+
+**Research**
+* [improv](https://github.com/draeloslab/wiki/wiki/improv)
+* [Linear Dimensionality Reduction Method Objective Functions](https://github.com/draeloslab/wiki/wiki/Linear-Dimensionality-Reduction-Method-Objective-Functions)
+
+**Equipment**
+* [Incubator ‐‐ Isotemp](https://github.com/draeloslab/wiki/wiki/Incubator-%E2%80%90%E2%80%90-Isotemp)
+* [Microscope Leica ‐ Installation and Usage
+](https://github.com/draeloslab/wiki/wiki/Microscope-Leica-%E2%80%90-Installation-and-Usage)
+* [Ultimaker S5 ‐ Assembly and Usage](https://github.com/draeloslab/wiki/wiki/Ultimaker-S5-%E2%80%90-Assembly-and-Usage)
+* [PC Build Guide](https://github.com/draeloslab/wiki/wiki/PC-Build-Guide)
+
