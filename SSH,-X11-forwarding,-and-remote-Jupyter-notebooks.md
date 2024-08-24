@@ -15,6 +15,7 @@ sudo systemctl restart sshd.service # this ensures the changes you made are load
 hostname -I # gets the IP for your client to connect to
 ```
 ## Keys
+### Mac
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
 # (pro tip: `C-x C-e` and `fc` can help edit multiline commands)
@@ -28,6 +29,36 @@ FILE="${HOME}/.ssh/${CLIENT}_to_${REMOTE}"
 ssh-keygen -t ed25519 -f $FILE -C $EMAIL
 cat $FILE.pub | ssh $USER@$HOST "mkdir -p ~/.ssh && cat >> ~/.ssh/authorized_keys"
 ssh $USER@$HOST -i $FILE
+```
+### Windows
+```bash
+# on client (you need to do this each time you connect to a server with a new client)
+# (pro tip: `C-x C-e` and `fc` can help edit multiline commands)
+$CLIENT="rioslaptop"
+$REMOTE="rhea"
+$EMAIL="riopar@umich.edu"
+$USER="riopar"
+$HOSTIP="10.65.20.147"
+
+$CONTENTS = "Host $REMOTE
+   hostname $HOSTIP # hostname -I
+   user $USER
+   IdentityFile $FILE"
+
+echo $CONTENTS > $HOME/.ssh/config
+
+$FILE="$HOME\.ssh\${CLIENT}_to_${REMOTE}"
+ssh-keygen -t ed25519 -f $FILE -C $EMAIL
+# when it asks for a passphrase, just hit 'enter'
+
+type "$FILE.pub" > ssh $REMOTE "mkdir -p ~/.ssh; cat >> ~/.ssh/authorized_keys"
+
+
+# To connect to the remote:
+ssh $REMOTE
+
+
+#ssh $USER@$HOST -i $FILE
 ```
 ## Configuring SSH
 You will mainly use two files to configure SSH.
