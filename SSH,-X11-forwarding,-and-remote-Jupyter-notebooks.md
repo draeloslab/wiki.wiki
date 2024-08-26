@@ -34,31 +34,32 @@ ssh $USER@$HOST -i $FILE
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
 # (pro tip: `C-x C-e` and `fc` can help edit multiline commands)
+# Do the following in windows powershell
 $CLIENT="rioslaptop"
 $REMOTE="rhea"
 $EMAIL="riopar@umich.edu"
 $USER="riopar"
 $HOSTIP="10.65.20.147"
-
+$FILE="$HOME\.ssh\${CLIENT}_to_${REMOTE}"
 $CONTENTS = "Host $REMOTE
    hostname $HOSTIP # hostname -I
    user $USER
    IdentityFile $FILE"
 
-echo $CONTENTS > $HOME/.ssh/config
 
-$FILE="$HOME\.ssh\${CLIENT}_to_${REMOTE}"
+$CONTENTS | Add-Content -Path $HOME\.ssh\config -Encoding utf8
+## If config file does not already exist: 
+## $CONTENTS | Out-File -FilePath $HOME\.ssh\config -Encoding utf8
+
 ssh-keygen -t ed25519 -f $FILE -C $EMAIL
 # when it asks for a passphrase, just hit 'enter'
 
-type "$FILE.pub" > ssh $REMOTE "mkdir -p ~/.ssh; cat >> ~/.ssh/authorized_keys"
-
+$PUBKEY = Get-Content -Path "$FILE.pub" | Out-String
+ssh $REMOTE "mkdir -p ~/.ssh; echo '$PUBKEY' >> ~/.ssh/authorized_keys"
 
 # To connect to the remote:
 ssh $REMOTE
 
-
-#ssh $USER@$HOST -i $FILE
 ```
 ## Configuring SSH
 You will mainly use two files to configure SSH.
