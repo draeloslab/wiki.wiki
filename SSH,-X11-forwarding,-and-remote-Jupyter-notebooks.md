@@ -1,20 +1,8 @@
-# Intro
-These are notes on how to set up SSH meant as a reference for someone who's done it before; they aren't meant as a guide.
+### ⚠️ Warning
+These are notes on how to set up SSH meant as a reference for someone who's done it before; they aren't meant as a guide. If you can't at least answer the question "In which directory are a Linux user's private keys stored by default?" off the top of your head, this document won't have enough detail for you to learn how to use SSH effectively and safely; it was originally written with brevity in mind, not clarity. Fortunately, there are a lot of really good guides to using SSH online, and so I recommend either googling one ([this one](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-to-connect-to-a-remote-server) seems fine) or asking someone else in the lab for guidance. [This](https://docs.google.com/presentation/d/1Q_CnY_qydlKG4d3de8I-0fy8rUQDAnVHKLbudx_SpIE/edit?usp=sharing) slideshow also explains some of these commands in more detail.
 
-# Setting up SSH on a new host
-```bash
-# on the remote server (you usually only need to do this once per computer)
-sudo apt install openssh-server # this installs and starts the ssh daemon
-
-# these steps are optional
-sudo nano /etc/ssh/sshd_config # (use any editor you like, nano is easy)
-# PasswordAuthentication No
-# X11Forwarding Yes
-
-sudo systemctl restart sshd.service # this ensures the changes you made are loaded
-hostname -I # gets the IP for your client to connect to
-```
-## Keys
+# Configuring a new client
+## Creating a Key pair
 ### Mac
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
@@ -33,7 +21,6 @@ ssh $USER@$HOST -i $FILE
 ### Windows
 ```bash
 # on client (you need to do this each time you connect to a server with a new client)
-# (pro tip: `C-x C-e` and `fc` can help edit multiline commands)
 # Do the following in windows powershell
 $CLIENT="rioslaptop"
 $REMOTE="rhea"
@@ -41,21 +28,21 @@ $EMAIL="riopar@umich.edu"
 $USER="riopar"
 $HOSTIP="10.65.20.147"
 $FILE="$HOME\.ssh\${CLIENT}_to_${REMOTE}"
-$CONTENTS = "Host $REMOTE
+$CONFIG_ENTRY = "Host $REMOTE
    hostname $HOSTIP # hostname -I
    user $USER
    IdentityFile $FILE"
 
-
-$CONTENTS | Add-Content -Path $HOME\.ssh\config -Encoding utf8
-## If config file does not already exist: 
-## $CONTENTS | Out-File -FilePath $HOME\.ssh\config -Encoding utf8
 
 ssh-keygen -t ed25519 -f $FILE -C $EMAIL
 # when it asks for a passphrase, just hit 'enter'
 
 $PUBKEY = Get-Content -Path "$FILE.pub" | Out-String
 ssh $REMOTE "mkdir -p ~/.ssh; echo '$PUBKEY' >> ~/.ssh/authorized_keys"
+
+$CONFIG_ENTRY | Add-Content -Path $HOME\.ssh\config -Encoding utf8NoBOM
+## If config file does not already exist: 
+## $CONTENTS | Out-File -FilePath $HOME\.ssh\config -Encoding utf8NoBOM
 
 # To connect to the remote:
 ssh $REMOTE
@@ -69,7 +56,7 @@ To configure user settings (like the default address, key file, or port for a ce
 Here's an example to what your `config` file might look like:
 
 ```
-# this sections lets me authenticate with github automatically
+# this section lets me authenticate with github automatically
 Host *github.com
   IdentityFile /Users/jonathangould/.ssh/personal_github_keypair
 
@@ -101,4 +88,18 @@ Unsecure way:
 ```bash
 (brontes) $ jupyter lab --no-browser --port 1234 --ip=0.0.0.0 # you could run this over ssh or just walk over
 # on tycho go to the url "http://${BRONTES_IP}:1234/lab?token=${TOKEN}"
+```
+
+# Setting up SSH on a new host (more for admins)
+```bash
+# on the remote server (you usually only need to do this once per computer)
+sudo apt install openssh-server # this installs and starts the ssh daemon
+
+# these steps are optional
+sudo vi /etc/ssh/sshd_config # (use any editor you like, nano is easy)
+# PasswordAuthentication No
+# X11Forwarding Yes
+
+sudo systemctl restart sshd.service # this ensures the changes you made are loaded
+hostname -I # gets the IP for your client to connect to
 ```
