@@ -70,10 +70,38 @@ Once you've done that, you'll need to install `pandastim` and `CaImAn`:
 (improv) cd /path/to/caiman/
 (improv) pip install -e .
 ```
-You'll do the same for `pandastim`. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
+If you're running on Linux, you'll need to set up environment variables:
+```
+export MKL_NUM_THREADS=1
+export OPENBLAS_NUM_THREADS=1
+export VECLIB_MAXIMUM_THREADS=1
+```
+If you're running on Windows, run the same commands but replace `export` with `set`
+
+You'll install `pandastim` in the same way, without the additional step of setting up environment variables. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
 ```
 export PYTHONPATH:/path/to/improv:/path/to/caiman_or_pandastim
 ```
+# Redis Data Store
+Currently, _improv_ is using the [Redis](https://redis.io) data store. To install redis, do the following steps:
+
+To install on Ubuntu:
+```
+sudo apt-get update
+sudo apt-get install redis
+```
+To test if it's been installed correctly, run the `redis-cli`:
+```
+redis-cli
+```
+And test with the `ping` command
+```
+127.0.0.1:6379> ping
+PONG
+```
+
+You'll also need to `pip install redis` in your _improv_ environment
+
 
 # Running _improv_ Demos
 ## Minimal Demo
