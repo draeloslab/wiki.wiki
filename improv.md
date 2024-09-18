@@ -180,3 +180,5 @@ tail -f global.log # make sure that your cwd is the improv directory
 ```
 (pstim) python experiments/improv.py
 ```
+
+If you run into an error where the TUI pops up, but NOT the GUI: follow this [tutorial](https://askubuntu.com/questions/308128/failed-to-load-platform-plugin-xcb-while-launching-qt5-app-on-linux-without)
