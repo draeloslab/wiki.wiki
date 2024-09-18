@@ -151,9 +151,9 @@ Running this example script, will generate a visual stimulus video.
 
 # Running an _improv_ experiment
 ```
-cd /path/to/improv/
-(improv) python demos/live/gen_spots.py
-(improv) improv run demos/live/live_spots.yaml
+cd /path/to/improv/demos/live/
+(improv) python gen_spots.py
+(improv) improv run live_spots.yaml
 ```
 _gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
@@ -168,8 +168,9 @@ To be able to run _improv_ with pandastim, you'll want to open 3 terminal window
 As a reminder:
 #### _improv_ Terminal Window
 ```
+# cd to improv/demos/live
 (improv) improv cleanup # make sure that no processes are running
-(improv) improv run demos/live/live_spots.yaml
+(improv) improv run live_spots.yaml
 ```
 #### `global.log` Terminal Window
 ```
