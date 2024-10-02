@@ -90,6 +90,30 @@ Unsecure way:
 # on tycho go to the url "http://${BRONTES_IP}:1234/lab?token=${TOKEN}"
 ```
 
+## Jupyter notebooks on multiple (local) computers
+This is basically Jonathan's workflow YMMV
+```bash
+tmux
+# make panes and log into the servers
+# (in tmux prompt) :set synchronize-panes on
+
+w # check who's logged in
+
+cd [your directory]
+git pull
+conda activate [your repo]
+PS1="($(hostname)) $ "
+pytest
+jupyter notebook password # please make sure you understand what the security implications of this workflow are
+OUTFILE=$(mktemp)
+ERRFILE=$(mktemp)
+PORT=1234
+echo "$OUTFILE" > ./workspace/al_generated/jupyter_outfile
+echo "$ERRFILE" > ./workspace/al_generated/jupyter_errfile
+jupyter lab . --no-browser --ip=0.0.0.0 --port=$PORT 1>$OUTFILE 2>$ERRFILE &
+for address in $(hostname -I); do echo http://$address:$PORT; done
+```
+
 # Setting up SSH on a new host (more for admins)
 ```bash
 # on the remote server (you usually only need to do this once per computer)
