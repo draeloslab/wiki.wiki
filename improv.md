@@ -57,7 +57,7 @@ If you do not see Python or pip in the module list, you may need to manually ins
 
 You'll probably need to pip install some extra modules as well: 
 ```
-pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph
+pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr
 ```
 
 Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
