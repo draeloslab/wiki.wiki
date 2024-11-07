@@ -6,7 +6,7 @@
 |Eros |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti  |Jake (primary), Tony |Building 25, Room #1613|
 |Ceres |Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 32-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti|Paula (primary), Yogya, Jonathan, Tony| Building 25, Room #1603|
 |Sedna |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-14900K <br> GPU: NVIDIA GeForce RTX 4090|Anjali (primary)| Med Sci II, Savier Lab
-|Brontes |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-14900K <br> GPU: NVIDIA GeForce RTX 4090|Anjali (primary), Josh, Tony| BSRB, Brontes Lab
+|Brontes |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-14900K <br> GPU: NVIDIA GeForce RTX 4090|Anjali (primary), Josh, Tony| BSRB, Burgess Lab
 |Rhea|Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 24-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti|Rio (primary), Tony|Building 25, Room #1613|
 |Bennu|Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 24-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti|Anjali (primary), Josh Tony|Building 25, Room #1613|
 
