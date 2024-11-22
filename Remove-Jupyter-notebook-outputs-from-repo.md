@@ -1,14 +1,14 @@
-Check that you don't have any uncommitted changes
+Check that you don't have any uncommitted changes:
 ```
 cd your/repo
 git status
 ```
-copy your repo onto a USB
+Copy your repo onto a USB:
 ```
 cp -r path/to/your/repo /media/[your username]/[usb name]
 # unmount the USB
 ```
-If you're ever using this copy to recover your repo, note `cp -r X/*` doesn't copy files that start with a ".", like the ".git" directory.
+(If you're ever using this copy to recover your repo, note `cp -r X/*` doesn't copy files that start with a ".", like the ".git" directory.)
 
 Install the necessary libraries:
 ```
@@ -25,6 +25,7 @@ It's from the official git-filter-repo repository; I skimmed it, it seems reason
 ```
 wget https://raw.githubusercontent.com/newren/git-filter-repo/refs/heads/main/contrib/filter-repo-demos/lint-history
 ```
+Rewrite the repo history:
 ```
 python lint-history nbstripout
 ```
