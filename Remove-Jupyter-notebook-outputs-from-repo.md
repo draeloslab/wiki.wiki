@@ -1,7 +1,7 @@
 Check that you don't have any uncommitted changes
 ```
-git status
 cd your/repo
+git status
 ```
 copy your repo onto a USB
 ```
