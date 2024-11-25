@@ -2,7 +2,7 @@
 
 # Download and Installation
 ## Clone repositories
-### For Draelos Lab's project-improv SSH: 
+### For Draelos Lab's improv SSH: 
 ```
 git clone git@github.com:draeloslab/improv.git
 ```
