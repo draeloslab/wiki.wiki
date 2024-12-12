@@ -49,10 +49,11 @@ conda list
 If you do not see Python or pip in the module list, you may need to manually install those. 
 
 ## Install _improv_ modules into the environment
+Make sure that you are in your `improv` environment before installing.
 ```
-(improv) pip install build
-(improv) python -m build
-(improv) pip install -e .  # pip install --editable . 
+pip install build
+python -m build
+pip install -e .  # pip install --editable . 
 ```
 
 You'll probably need to pip install some extra modules as well: 
@@ -64,11 +65,13 @@ Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
 
 Once you've done that, you'll need to install `pandastim` and `CaImAn`:
 ```
-(improv) pip install -e . caiman
+pip install -e . caiman
+```
 
-# alternate way of doing this is:
-(improv) cd /path/to/caiman/
-(improv) pip install -e .
+An alternative way of doing this is:
+```
+cd /path/to/caiman/
+pip install -e .
 ```
 If you're running on Linux, you'll need to set up environment variables:
 ```
@@ -78,10 +81,6 @@ export VECLIB_MAXIMUM_THREADS=1
 ```
 If you're running on Windows, run the same commands but replace `export` with `set`
 
-You'll install `pandastim` in the same way, without the additional step of setting up environment variables. If there is a missing `pyproject.toml`, you'll want to instead just add the respective directory to your path:
-```
-export PYTHONPATH:/path/to/improv:/path/to/caiman_or_pandastim
-```
 # Redis Data Store
 Currently, _improv_ is using the [Redis](https://redis.io) data store. To install redis, do the following steps:
 
@@ -136,7 +135,7 @@ conda activate pstim
 (pstim) conda install numpy scipy matplotlib zeromq
 (pstim) pip install panda3d zmq pandas qdarkstyle
 ```
-Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal
+Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal. You can also just install these modules into you `improv` environment, as there are currently no conflicts with any of these modules. 
 ```
 (pstim) python pandastim/examples/open_loop.py
 ```
@@ -145,15 +144,13 @@ If you run into an issue where `pandastim` is an unknown module, you'll need to 
 export PYTHONPATH=$PYTHONPATH:/path/to/pandastim   # for Ubuntu
 export PYTHONPATH="/path/to/pandastim:$PYTHONPATH" # for Mac
 ```
-When running this module, make sure that you find the correct path for default_params.json in __line 42__ in `stimuli/stimulus.py`. You'll need to specify the correct path which is usually in `resources/params/default_params.json`. You might also need to add a `import logging` statement in the beginning.
-
 Running this example script, will generate a visual stimulus video.
 
 # Running an _improv_ experiment
 ```
 cd /path/to/improv/demos/live/
-(improv) python gen_spots.py
-(improv) improv run live_spots.yaml
+python gen_spots.py
+improv run live_spots.yaml
 ```
 _gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
@@ -169,8 +166,8 @@ As a reminder:
 #### _improv_ Terminal Window
 ```
 # cd to improv/demos/live
-(improv) improv cleanup # make sure that no processes are running
-(improv) improv run live_spots.yaml
+improv cleanup # make sure that no processes are running
+improv run live_spots.yaml
 ```
 #### `global.log` Terminal Window
 ```
@@ -178,7 +175,7 @@ tail -f global.log # make sure that your cwd is the improv directory
 ```
 #### pandastim Terminal Window
 ```
-(pstim) python experiments/improv.py
+python experiments/improv.py
 ```
 
 If you run into an error where the TUI pops up, but NOT the GUI: follow this [tutorial](https://askubuntu.com/questions/308128/failed-to-load-platform-plugin-xcb-while-launching-qt5-app-on-linux-without)
