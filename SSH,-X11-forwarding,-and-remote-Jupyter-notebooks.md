@@ -2,6 +2,7 @@
 These are notes on how to set up SSH meant as a reference for someone who's done it before; they aren't meant as a guide. If you can't at least answer the question "In which directory are a Linux user's private keys stored by default?" off the top of your head, this document won't have enough detail for you to learn how to use SSH effectively and safely; it was originally written with brevity in mind, not clarity. Fortunately, there are a lot of really good guides to using SSH online, and so I recommend either googling one ([this one](https://www.digitalocean.com/community/tutorials/how-to-use-ssh-to-connect-to-a-remote-server) seems fine) or asking someone else in the lab for guidance. [This](https://docs.google.com/presentation/d/1Q_CnY_qydlKG4d3de8I-0fy8rUQDAnVHKLbudx_SpIE/edit?usp=sharing) slideshow also explains some of these commands in more detail.
 
 # Configuring a new client
+todo: maybe use [ssh-import-id](https://github.com/dustinkirkland/ssh-import-id)?
 ## Creating a Key pair
 ### Mac
 ```bash
