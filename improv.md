@@ -65,7 +65,7 @@ Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
 
 Once you've done that, you'll need to install `pandastim` and `CaImAn`:
 ```
-pip install -e . caiman
+pip install -e . 
 ```
 
 An alternative way of doing this is:
@@ -128,16 +128,18 @@ You should see the improv GUI pop up, where you can use the commands `setup`, `r
 # Setting up pandastim
 [`pandastim`](https://github.com/Naumann-Lab/pandastim) is a package that generates visual stimuli using the Panda3d library. 
 
-## Creating `pstim` environment
+## Creating `pstim` environment (OPTIONAL)
 ```
 conda create -n pstim python=3.10
 conda activate pstim
-(pstim) conda install numpy scipy matplotlib zeromq
-(pstim) pip install panda3d zmq pandas qdarkstyle
+```
+```
+conda install numpy scipy matplotlib zeromq
+pip install panda3d zmq pandas qdarkstyle
 ```
 Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal. You can also just install these modules into you `improv` environment, as there are currently no conflicts with any of these modules. 
 ```
-(pstim) python pandastim/examples/open_loop.py
+python pandastim/examples/open_loop.py
 ```
 If you run into an issue where `pandastim` is an unknown module, you'll need to specify your `PYTHONPATH`:
 ```
