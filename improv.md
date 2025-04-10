@@ -1,4 +1,4 @@
-[_improv_](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. 
+[_improv_](https://github.com/project-improv/improv) is a streaming software platform that is designed to enable adaptive experiments. By analyzing data as they are acquired, we can gain insights into the current brain state in real-time and use this information to dynamically adjust an experiment's while data collection is ongoing. This page will help through the installation process and run through demos to ensure successful installation. (Note: there is a [TLDR](#tldr) section for those who just need a quick reminder of commands).
 
 # Download and Installation
 ## Clone repositories
@@ -181,3 +181,37 @@ python experiments/improv.py
 ```
 
 If you run into an error where the TUI pops up, but NOT the GUI: follow this [tutorial](https://askubuntu.com/questions/308128/failed-to-load-platform-plugin-xcb-while-launching-qt5-app-on-linux-without)
+
+<a id="tldr"></a>
+# TLDR
+If you're simply a pro at installing improv now but need a short little tutorial for a fresh improv tutorial, look no further. Here's the TLDR version.
+
+## Clone Repos (if you've already done this, you can skip to "[Creating improv env](#creating-env)")
+```
+git clone git@github.com:draeloslab/improv.git
+git clone git@github.com:project-improv/CaImAn.git
+git clone git@github.com:draeloslab/pandastim.git
+```
+
+<a id="creating-env"></a>
+## Creating improv env 
+```
+conda create -n improv python=3.10
+conda activate improv
+
+# MAKE SURE YOU'RE IN THE IMPROV DIRECTORY
+pip install build
+python -m build
+pip install -e .  # pip install --editable . 
+
+pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr panda3d zmq pandas qdarkstyle
+
+conda install numpy scipy matplotlib zeromq
+```
+
+Navigate to the CaImAn repo
+```
+pip install -e .  # pip install --editable . 
+```
+
+
