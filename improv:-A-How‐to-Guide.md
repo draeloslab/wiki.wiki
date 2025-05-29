@@ -1,7 +1,6 @@
-# _improv_: A How-to Guide
 This guide is intended to help set up and run an _improv_ experiment. _improv_ and its required modules should already be installed on the lab's designated _improv_ PC workstation. If it's not, please checkout the [_improv_ Wiki guide](https://github.com/draeloslab/wiki/wiki/improv) for installation instructions. 
 
-## Setup
+## Setting up environments
 1. Open Terminal
 2. Change the directory to the "Code" directory and run the `improv_setup.sh` script. This will set the necessary Python paths and will activate the _improv_ conda environment.
 
@@ -19,7 +18,7 @@ __NOTE__: You can toggle back and forth between different terminal windows with 
 * Always good to make sure the correct IP addresses and port numbers are listed in these scripts. We're working with two PC's so making sure the appropriate IP address is listed is essential. Here we will be looking at two scripts (_pandastim_'s `experiments/improv.py` and _improv_'s `demos/live/live_spots.yaml`) 
   * For _pandastim_, open the `experiments/improv.py` script and ensure that the IP address listed in line 16 matches your designated _improv_ PC's IP address.
     ```
-    pstim_comms = {“topic”: “stim”, “port”: “####”, “ip”: r”tcp://10.##.##.###:”
+    pstim_comms = {“topic”: “stim”, “port”: “####”, “ip”: r”tcp://##.##.##.###:”
     ```
     And make sure that the port number here matches the port number listed in the _improv_ `demos/live/live_spots.yaml` "Stimulus" section. 
     <img width="532" alt="Screenshot 2025-05-29 at 2 39 10 PM" src="https://github.com/user-attachments/assets/cb38039f-a3cd-4d06-a134-b7a0b4c1a229" />
@@ -28,6 +27,72 @@ __NOTE__: You can toggle back and forth between different terminal windows with 
 
     <img width="667" alt="Screenshot 2025-05-29 at 2 29 42 PM" src="https://github.com/user-attachments/assets/14e3f373-67c3-40a4-aa81-0c80e9294036" />
 
-## Running
+## Setting up an _improv_ experiment
+### Setting up _pandastim_ and _improv_
+On the _improv_ PC:
 
+Once you have set up your conda environments and have created two terminal windows, you are ready to start an experiment. 
 
+<u> _pandastim_ Terminal Window<u>
+```
+python experiments/improv.py
+```
+This will open a large black window for displaying stimuli. Drag this window to the stimulus monitor. This window simply waits for input from _improv_. 
+
+<u>_improv_ Terminal Window<u>
+```
+cd demos/live
+improv run live_spots.yaml
+```
+This will open both a GUI and a TUI.  
+
+### Setting up Microscope computer's connection
+#### _Brucker2P_
+__Experiment Run__
+
+On the Microscope PC:
+1. Hit "WIN" key and search for "Anaconda"
+2. Double click and open up an Anaconda terminal
+3. Inside the terminal, enter:
+   ```
+   conda activate impro
+   cd github 
+   ```
+4. (On the _improv_ PC) Set up an _improv_ experiment (See section)
+5. To start imaging, enter
+   ```
+   python streaming/ZMQStream.py
+   ```
+6. To stop imaging, hit Q on keyboard. 
+
+#### _Scanbox_
+__Test Connection__
+
+On the Microscope PC:
+
+1. Navigate to `Github/scanbox/notebooks` and open `test_connection.m` in MATLAB
+2. (On the _improv_ PC) Set up an _improv_ experiment (See section)
+3. Run file (__NOTE__: You should expect to see some images on _improv_ if the connection is established and _improv_ is set up correctly. You can ignore the color distortion of the images displayed on the _improv_ GUI)
+
+__Experiment Run__
+
+1. Restart MATLAB and Scanbox (i.e. close all lingering windows)
+2. Start Scanbox
+3. Select "rolling" as plug-in on Scanbox GUI
+4. (On the _improv_ PC) Set up an _improv_ experiment (See section)
+5. To start imaging, click "Grab" button on Scanbox GUI
+6. To stop imaging, click "Abort" button on Scanbox GUI
+
+### Running an _improv_ experiment
+
+There are four commands you can use in the TUI: `setup`, `run`, `stop`, `quit`. `setup` begins the setup process and you must wait until all Actors are ready before entering the `run` command. 
+
+![tui](https://github.com/user-attachments/assets/a2220990-5e8f-4d7a-8122-ead277ce1f4a)
+
+When you are ready to end the experiment, enter the `stop` command. During this process, data will be saved and stored in the output folder. Before entering the `quit` command, ensure that the data has been saved. 
+
+__NOTE__: When you begin an _improv_ run, a `global.log` is created. This is an important document that lets you track any errors/updates from the experiment run. To follow along, you can setup a third terminal window and enter the _improv_ repo and change the directory to the `demos/live` folder
+```
+tail -f global.log
+```
+This will open the tail end of the log file.
