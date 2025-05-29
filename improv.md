@@ -15,6 +15,12 @@ git clone git@github.com:project-improv/CaImAn.git
 git clone git@github.com:draeloslab/pandastim.git
 ```
 
+### For BayesOpt SSH:
+```
+git clone git@github.com:draeloslab/BayesOpt.git
+```
+You'll need to be in the _improv_ branch for the BayesOpt repo. 
+
 ## Install Miniforge
 
 First, we need to install [`Miniforge`](https://github.com/conda-forge/miniforge) to have access to conda and mamba. Download the right Miniforge file for your OS, and then install using the terminal:
@@ -191,6 +197,12 @@ If you're simply a pro at installing improv now but need a short little tutorial
 git clone git@github.com:draeloslab/improv.git
 git clone git@github.com:project-improv/CaImAn.git
 git clone git@github.com:draeloslab/pandastim.git
+git clone git@github.com:draeloslab/BayesOpt.git
+```
+
+For the BayesOpt repo, make sure that you are in the _improv_ branch.
+```
+git checkout improv
 ```
 
 <a id="creating-env"></a>
