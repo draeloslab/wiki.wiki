@@ -5,10 +5,18 @@ This guide is intended to help set up and run an _improv_ experiment. _improv_ a
 2. Change the directory to the "Code" directory and run the `improv_setup.sh` script. This will set the necessary Python paths and will activate the _improv_ conda environment.
 
    ![improv setup-2](https://github.com/user-attachments/assets/32cc11d2-4df0-42ee-8810-a75903c9f2d6)
+   ```
+   cd Desktop/Code
+   source improv_setup.sh
+   ```
 
 3. Open a second terminal window and run the `pstim_setup.sh` script.
 
    ![pstim setup](https://github.com/user-attachments/assets/4ddfe96d-1346-498c-a9fb-3288d6c8953d)
+   ```
+   cd ../
+   source pstim_setup.sh
+   ```
 4. To access the codebase, go to the respective terminal window and type the command `code .` and this will open the codebase of that directory.
 
 __NOTE__: You can toggle back and forth between different terminal windows with ALT + 1 (or whatever number window you are trying to access)
@@ -30,7 +38,16 @@ This will open a large black window for displaying stimuli. Drag this window to 
 cd demos/live
 improv run live_spots.yaml
 ```
-This will open both a GUI and a TUI.  
+This will open both a GUI and a TUI. There are three files within the _improv_ repo that are important for running experiments:
+
+__`live_spots.yaml`__
+This YAML file contains the details about the experiment. This is where we choose which Actors will be in play (e.g. swapping out a BayesOpt optimizer for Random Sampling). For now, there shouldn't be too much that needs to be modified.  
+
+__`gen_stim.py`__
+This Python script generates the stimulus parameter space. Here, you can define each stimulus parameter and the specific initial stimuli set you wish to initialize your experiment with. 
+
+__`live_caiman_params.yaml`__
+This YAML file contains the parameters needed for the calcium imaging analysis. Here, you can set the parameters that are specific for a particular desired experiment. 
 
 ### Setting up Microscope computer's connection
 It is good practice to set up the Microscope computer's image acquisition process before running _improv_. 
