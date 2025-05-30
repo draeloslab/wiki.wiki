@@ -155,17 +155,19 @@ export PYTHONPATH="/path/to/pandastim:$PYTHONPATH" # for Mac
 Running this example script, will generate a visual stimulus video.
 
 # Running an _improv_ experiment
+For a in-depth tutorial on running _improv_, check out this [how-to guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide).
 ```
 cd /path/to/improv/demos/live/
 python gen_spots.py
 improv run live_spots.yaml
 ```
-_gen_spots.py_ is a script that will generate spots stimuli and save as a numpy file. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
+_gen_spots.py_ is a script that will generate the stimulus parameter space. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
 If you run into weird errors, check the `global.log` file to read through the error logs. The log file will generate in your current working directory. If you'd like to see the log file update in your terminal, open a new terminal window:
 ```
 tail -f global.log
 ```
+
 
 ## Running _improv_ in tandem with pandastim
 To be able to run _improv_ with pandastim, you'll want to open 3 terminal windows. One for improv, the other for your global.log file, and one for pandastim. 
@@ -225,5 +227,7 @@ Navigate to the CaImAn repo
 ```
 pip install -e .  # pip install --editable . 
 ```
+
+For a in-depth tutorial on running _improv_, check out this [how-to guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide).
 
 
