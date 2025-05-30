@@ -13,6 +13,7 @@ Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0
 
 **Research**
 * [improv: a software for adaptive experiments](https://github.com/draeloslab/wiki/wiki/improv)
+* [improv: A How-To Guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide)
 * [Linear Dimensionality Reduction Method Objective Functions](https://github.com/draeloslab/wiki/wiki/Linear-Dimensionality-Reduction-Method-Objective-Functions)
 
 **Equipment**
