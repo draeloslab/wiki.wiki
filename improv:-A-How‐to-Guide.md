@@ -92,7 +92,8 @@ __Experiment Run__
 
 There are four commands you can use in the TUI: `setup`, `run`, `stop`, `quit`. `setup` begins the setup process and you must wait until all Actors are ready before entering the `run` command. 
 
-![tui](https://github.com/user-attachments/assets/a2220990-5e8f-4d7a-8122-ead277ce1f4a)
+![tui](https://github.com/user-attachments/assets/8e7c063f-7843-49bb-960f-64f2e019888e)
+
 
 When you are ready to end the experiment, enter the `stop` command. During this process, data will be saved and stored in the output folder. Before entering the `quit` command, ensure that the data has been saved.
 
