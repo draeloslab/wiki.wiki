@@ -61,17 +61,17 @@ It is good practice to set up the Microscope computer's image acquisition proces
 __Experiment Run__
 
 On the Microscope PC:
-1. Hit "WIN" key and search for "Anaconda"
-2. Double click and open up an Anaconda terminal
+1. On the task bar, search for "Anaconda"
+2. Double click and open up an Anaconda prompt terminal
 3. Inside the terminal, enter:
    ```
-   conda activate impro
-   cd github 
+   conda activate improv
+   cd bruker2P_control 
    ```
 4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#run-improv))
 5. To start imaging, enter
    ```
-   python streaming/ZMQStream.py
+   python streaming/ZMQ_Stream.py
    ```
 6. To stop imaging, hit Q on keyboard. 
 
