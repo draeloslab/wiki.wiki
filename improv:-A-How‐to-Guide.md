@@ -104,6 +104,9 @@ There are four commands you can use in the TUI: `setup`, `run`, `stop`, `quit`. 
 When you are ready to end the experiment, enter the `stop` command. During this process, data will be saved and stored in the output folder. Before entering the `quit` command, ensure that the data has been saved.
 
 __NOTE__: _improv_ requires an output folder with an initialization file to run, however, each time you run, it will overwrite any existing output folder. To prevent this, run the `reset_output.sh` script. This will rename your output folder with a date and dataset number tag (e.g. output_052925_ds1 for the first dataset of 05/29/25 experiments), and will create a new output folder that is ready for the next experiment run. 
+```
+source ../../reset_output.sh
+```
 
 __NOTE__: When you begin an _improv_ run, a `global.log` is created. This is an important document that lets you track any errors/updates from the experiment run. To follow along, you can setup a third terminal window and enter the _improv_ repo and change the directory to the `demos/live` folder and run the command
 ```
