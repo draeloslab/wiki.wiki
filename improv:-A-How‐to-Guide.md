@@ -34,6 +34,12 @@ python experiments/improv.py
 This will open a large black window for displaying stimuli. Drag this window to the stimulus monitor. This window simply waits for input from _improv_. 
 
 <u>_improv_ Terminal Window<u>
+Before running anything, make sure that you are in the correct git branch. In our case, we will be using the `live_spots` branch. To change branches, simply enter the command
+```
+git checkout live_spots
+```
+This will automatically change branches, or will let you know that you already in the branch.
+Next, you'll need to change to the `demos/live` folder to run the desired experiment. 
 ```
 cd demos/live
 improv run live_spots.yaml
