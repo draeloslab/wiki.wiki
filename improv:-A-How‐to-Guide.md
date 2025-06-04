@@ -19,7 +19,7 @@ This guide is intended to help set up and run an _improv_ experiment. _improv_ a
    ```
 4. To access the codebase, go to the respective terminal window and type the command `code .` and this will open the codebase of that directory.
 
-__NOTE__: You can toggle back and forth between different terminal windows with ALT + 1 (or whatever number window you are trying to access)
+__NOTE__: You can toggle back and forth between different terminal windows with __ALT + 1__ (or whatever number window you are trying to access)
 
 ## Setting up an _improv_ experiment
 ### Setting up _pandastim_ and _improv_
@@ -74,7 +74,7 @@ On the Microscope PC:
    ```
    python streaming/ZMQ_Stream.py
    ```
-6. To stop imaging, hit Q on keyboard. 
+6. To stop imaging, hit __Q__ on keyboard. 
 
 #### _Scanbox_
 __Test Connection__
@@ -101,7 +101,14 @@ There are four commands you can use in the TUI: `setup`, `run`, `stop`, `quit`. 
 
 ![tui](https://github.com/user-attachments/assets/8e7c063f-7843-49bb-960f-64f2e019888e)
 
+__NOTE__: When you begin an _improv_ run, a `global.log` is created. This is an important document that lets you track any errors/updates from the experiment run. To follow along, you can setup a third terminal window and enter the _improv_ repo and change the directory to the `demos/live` folder and run the command
+```
+tail -f global.log
+```
+This will open the tail end of the log file. It is good practice to save the log file in its respective output folder. 
 
+### Ending an _improv_ experiment
+#### _improv_
 When you are ready to end the experiment, enter the `stop` command. During this process, data will be saved and stored in the output folder. Before entering the `quit` command, ensure that the data has been saved.
 
 __NOTE__: _improv_ requires an output folder with an initialization file to run, however, each time you run, it will overwrite any existing output folder. To prevent this, run the `reset_output.sh` script. This will rename your output folder with a date and dataset number tag (e.g. output_052925_ds1 for the first dataset of 05/29/25 experiments), and will create a new output folder that is ready for the next experiment run. 
@@ -109,11 +116,11 @@ __NOTE__: _improv_ requires an output folder with an initialization file to run,
 source ../../reset_output.sh
 ```
 
-__NOTE__: When you begin an _improv_ run, a `global.log` is created. This is an important document that lets you track any errors/updates from the experiment run. To follow along, you can setup a third terminal window and enter the _improv_ repo and change the directory to the `demos/live` folder and run the command
-```
-tail -f global.log
-```
-This will open the tail end of the log file. It is good practice to save the log file in its respective output folder. 
+#### _pandastim_
+There are a couple of ways to exit out of the _pandastim_ stimulus display window: 
+1. Navigate to the _pandastim_ terminal window and hit __CTRL + C__ twice to quit the program, OR
+2. Navigate to the _pandastim_ terminal window and hit __CTRL + Z__ and then `kill #` (# corresponds to the process number)
+
 
 ## Tips
 ### Things to check: 
@@ -131,7 +138,7 @@ This will open the tail end of the log file. It is good practice to save the log
 
 ### Potential Errors and Fixes
 * A good practice is "cleaning up" between experiments using the command `improv cleanup`. This command will kill any lingering processes. It's especially useful if _improv_ "exits dirtily," which sometimes occurs when processes aren't closing properly (not a huge concern). 
-  * NOTE: Sometimes this command, however, stalls out. If that happens, simply hit CTRL + C to stop the command. Then run the command `sudo pkill improv` to forcefully kill the _improv_ process. This should be a last resort.
+  * NOTE: Sometimes this command, however, stalls out. If that happens, simply hit __CTRL + C__ to stop the command. Then run the command `sudo pkill improv` to forcefully kill the _improv_ process. This should be a last resort.
 * Sometimes, the redis-server must be reset. Occasionally, the `improv cleanup` will resolve this, but other times you can use the command `sudo /etc/init.d/redis-server stop` 
 
 NOTE: If you run into _any_ error that you are unsure about, please contact Anjali Shankar (anjshnkr), Paula Wu (paulawu), or Anne Draelos (adraelos) 
