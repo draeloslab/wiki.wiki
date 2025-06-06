@@ -22,39 +22,6 @@ This guide is intended to help set up and run an _improv_ experiment. _improv_ a
 __NOTE__: You can toggle back and forth between different terminal windows with __ALT + 1__ (or whatever number window you are trying to access)
 
 ## Setting up an _improv_ experiment
-### Setting up _pandastim_ and _improv_
-On the _improv_ PC:
-
-Once you have set up your conda environments and have created two terminal windows, you are ready to start an experiment. 
-
-<u> _pandastim_ Terminal Window<u>
-```
-python experiments/improv.py
-```
-This will open a large black window for displaying stimuli. Drag this window to the stimulus monitor. This window simply waits for input from _improv_. 
-
-<u>_improv_ Terminal Window<u>
-
-Before running anything, make sure that you are in the correct git branch. In our case, we will be using the `live_spots` branch. To change branches, simply enter the command
-```
-git checkout live_spots
-```
-This will automatically change branches, or will let you know that you already in the branch.
-Next, you'll need to change to the `demos/live` folder to run the desired experiment. 
-```
-cd demos/live
-improv run live_spots.yaml
-```
-This will open both a GUI and a TUI. There are three files within the _improv_ repo that are important for running experiments:
-
-__`live_spots.yaml`__
-This YAML file contains the details about the experiment. This is where we choose which Actors will be in play (e.g. swapping out a BayesOpt optimizer for Random Sampling). For now, there shouldn't be too much that needs to be modified.  
-
-__`gen_stim.py`__
-This Python script generates the stimulus parameter space. Here, you can define each stimulus parameter and the specific initial stimuli set you wish to initialize your experiment with. 
-
-__`live_caiman_params.yaml`__
-This YAML file contains the parameters needed for the calcium imaging analysis. Here, you can set the parameters that are specific for a particular desired experiment. 
 
 ### Setting up Microscope computer's connection
 It is good practice to set up the Microscope computer's image acquisition process before running _improv_. 
@@ -93,6 +60,39 @@ __Experiment Run__
 4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#run-improv))
 5. To start imaging, click "Grab" button on Scanbox GUI
 6. To stop imaging, click "Abort" button on Scanbox GUI
+### Setting up _pandastim_ and _improv_
+On the _improv_ PC:
+
+Once you have set up your conda environments and have created two terminal windows, you are ready to start an experiment. 
+
+<u> _pandastim_ Terminal Window<u>
+```
+python experiments/improv.py
+```
+This will open a large black window for displaying stimuli. Drag this window to the stimulus monitor. This window simply waits for input from _improv_. 
+
+<u>_improv_ Terminal Window<u>
+
+Before running anything, make sure that you are in the correct git branch. In our case, we will be using the `live_spots` branch. To change branches, simply enter the command
+```
+git checkout live_spots
+```
+This will automatically change branches, or will let you know that you already in the branch.
+Next, you'll need to change to the `demos/live` folder to run the desired experiment. 
+```
+cd demos/live
+improv run live_spots.yaml
+```
+This will open both a GUI and a TUI. There are three files within the _improv_ repo that are important for running experiments:
+
+__`live_spots.yaml`__
+This YAML file contains the details about the experiment. This is where we choose which Actors will be in play (e.g. swapping out a BayesOpt optimizer for Random Sampling). For now, there shouldn't be too much that needs to be modified.  
+
+__`gen_stim.py`__
+This Python script generates the stimulus parameter space. Here, you can define each stimulus parameter and the specific initial stimuli set you wish to initialize your experiment with. 
+
+__`live_caiman_params.yaml`__
+This YAML file contains the parameters needed for the calcium imaging analysis. Here, you can set the parameters that are specific for a particular desired experiment. 
 
 <a id="run-improv"></a>
 ### Running an _improv_ experiment
