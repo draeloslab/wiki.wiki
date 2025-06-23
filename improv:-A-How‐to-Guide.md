@@ -58,7 +58,7 @@ __Experiment Run__
 2. Start Scanbox
 3. Select "rolling" as plug-in on Scanbox GUI
 4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#run-improv))
-5. To start imaging, click "Grab" button on Scanbox GUI
+5. To start imaging, click "Focus" button on Scanbox GUI
 6. To stop imaging, click "Abort" button on Scanbox GUI
 ### Setting up _pandastim_ and _improv_
 On the _improv_ PC:
