@@ -36,7 +36,7 @@ On the Microscope PC:
    conda activate improv
    cd bruker2P_control 
    ```
-4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#run-improv))
+4. (On the _improv_ PC) Set up an _improv_ experiment (see below [section](#setup-improv))
 5. To start imaging, enter
    ```
    python streaming/ZMQ_Stream.py
