@@ -143,7 +143,7 @@ conda activate pstim
 conda install numpy scipy matplotlib zeromq
 pip install panda3d zmq pandas qdarkstyle
 ```
-Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal. You can also just install these modules into you `improv` environment, as there are currently no conflicts with any of these modules. 
+Once you've activated your `pstim` environment and have installed the minimum required modules, try running one of the examples in your terminal. __NOTE: You can also just install these modules into you `improv` environment, as there are currently no conflicts with any of these modules.__ 
 ```
 python pandastim/examples/open_loop.py
 ```
@@ -156,39 +156,7 @@ Running this example script, will generate a visual stimulus video.
 
 # Running an _improv_ experiment
 For a in-depth tutorial on running _improv_, check out this [how-to guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide).
-```
-cd /path/to/improv/demos/live/
-python gen_spots.py
-improv run live_spots.yaml
-```
-_gen_spots.py_ is a script that will generate the stimulus parameter space. _live_spots.yaml_ is the YAML file that will define the experimental pipeline and call upon the respective _actors_. 
 
-If you run into weird errors, check the `global.log` file to read through the error logs. The log file will generate in your current working directory. If you'd like to see the log file update in your terminal, open a new terminal window:
-```
-tail -f global.log
-```
-
-
-## Running _improv_ in tandem with pandastim
-To be able to run _improv_ with pandastim, you'll want to open 3 terminal windows. One for improv, the other for your global.log file, and one for pandastim. 
-
-As a reminder:
-#### _improv_ Terminal Window
-```
-# cd to improv/demos/live
-improv cleanup # make sure that no processes are running
-improv run live_spots.yaml
-```
-#### `global.log` Terminal Window
-```
-tail -f global.log # make sure that your cwd is the improv directory
-```
-#### pandastim Terminal Window
-```
-python experiments/improv.py
-```
-
-If you run into an error where the TUI pops up, but NOT the GUI: follow this [tutorial](https://askubuntu.com/questions/308128/failed-to-load-platform-plugin-xcb-while-launching-qt5-app-on-linux-without)
 
 <a id="tldr"></a>
 # TLDR
