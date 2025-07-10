@@ -4,18 +4,27 @@ This guide is intended to help set up and run an _improv_ experiment. _improv_ a
 1. Open Terminal
 2. Change the directory to the "Code" directory and run the `improv_setup.sh` script. This will set the necessary Python paths and will activate the _improv_ conda environment.
 
-   ![improv setup-2](https://github.com/user-attachments/assets/32cc11d2-4df0-42ee-8810-a75903c9f2d6)
+   
+   ![improv setup1](https://github.com/user-attachments/assets/e5c053ea-74df-4cab-bbb9-11deca257a24)
    ```
-   cd Desktop/Code
+   cd Desktop/Code/improv
    source improv_setup.sh
    ```
-
-3. Open a second terminal window and run the `pstim_setup.sh` script.
-
-   ![pstim setup](https://github.com/user-attachments/assets/4ddfe96d-1346-498c-a9fb-3288d6c8953d)
+   or, you can do it one line: 
    ```
-   cd ../
+   source Desktop/Code/improv/improv_setup.sh
+   ```
+3. Open a second terminal window and run the `pstim_setup.sh` script.
+   
+   ![pstims etup 2](https://github.com/user-attachments/assets/68ccf461-da4d-4f98-bf6c-f6f3c17a7e34)
+
+   ```
+   cd ../pandastim
    source pstim_setup.sh
+   ``` 
+   or, you can do it one line: 
+   ```
+   source ../pandastim/pstim_setup.sh
    ```
 4. To access the codebase, go to the respective terminal window and type the command `code .` and this will open the codebase of that directory.
 
