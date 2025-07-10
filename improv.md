@@ -157,7 +157,6 @@ Running this example script, will generate a visual stimulus video.
 # Running an _improv_ experiment
 For a in-depth tutorial on running _improv_, check out this [how-to guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide).
 
-
 <a id="tldr"></a>
 # TLDR
 If you're simply a pro at installing improv now but need a short little tutorial for a fresh improv tutorial, look no further. Here's the TLDR version.
