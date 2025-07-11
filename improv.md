@@ -64,7 +64,7 @@ pip install -e .  # pip install --editable .
 
 You'll probably need to pip install some extra modules as well: 
 ```
-pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr
+pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr numba
 ```
 
 Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
@@ -181,7 +181,7 @@ pip install build
 python -m build
 pip install -e .  # pip install --editable . 
 
-pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr panda3d zmq pandas qdarkstyle
+pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn tqdm pynwb ipyparallel holoviews tensorflow peakutils pims pyqtgraph zarr panda3d zmq pandas qdarkstyle numba
 
 conda install numpy scipy matplotlib zeromq
 ```
