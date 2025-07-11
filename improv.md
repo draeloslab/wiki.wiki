@@ -69,12 +69,8 @@ pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn 
 
 Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
 
-Once you've done that, you'll need to install `pandastim` and `CaImAn`:
-```
-pip install -e . 
-```
+Once you've done that, you'll need to install `CaImAn` into your conda environment:
 
-An alternative way of doing this is:
 ```
 cd /path/to/caiman/
 pip install -e .
