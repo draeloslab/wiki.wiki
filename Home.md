@@ -15,6 +15,7 @@ Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0
 * [improv: a software for adaptive experiments](https://github.com/draeloslab/wiki/wiki/improv)
 * [improv: A How-To Guide](https://github.com/draeloslab/wiki/wiki/improv:-A-How%E2%80%90to-Guide)
 * [Linear Dimensionality Reduction Method Objective Functions](https://github.com/draeloslab/wiki/wiki/Linear-Dimensionality-Reduction-Method-Objective-Functions)
+* [Visual Stim Preliminary Data](https://github.com/draeloslab/wiki/wiki/Visual-Stim-Preliminary-Data-Analysis)
 
 **Equipment**
 * [Incubator (Isotemp) - Usage](https://github.com/draeloslab/wiki/wiki/Incubator-%E2%80%90%E2%80%90-Isotemp)
