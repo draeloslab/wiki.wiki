@@ -31,28 +31,33 @@
 It is useful to track the amount of resources being used on computing platforms like Great Lakes. This will allow you to monitor spending and is also useful in determining the settings (number of hours, number of cores, memory, etc.) required for specific computing tasks. 
 
 [Great Lakes User Guide](https://documentation.its.umich.edu/arc-hpc/greatlakes/user-guide)
-The following information in specific can be found in the [FAQs](https://documentation.its.umich.edu/node/5145) of the user guide.
-<img width="879" height="558" alt="Screenshot 2025-08-21 at 2 52 49 PM" src="https://github.com/user-attachments/assets/5cdaf4b4-073b-4626-875b-5775c812b602" />
 
-(use `sreport -help` command for more info or go to [sreport documentation](https://slurm.schedmd.com/sreport.html)
+* The following information in specific can be found in the [FAQs](https://documentation.its.umich.edu/node/5145) of the user guide.
 
-Example of accessing total utilization by user (from specified start date): 
-<img width="622" height="148" alt="Screenshot 2025-08-21 at 2 57 15 PM" src="https://github.com/user-attachments/assets/2668b1b9-29a6-48ac-a115-cc91d7abda49" />
+* <img width="879" height="558" alt="Screenshot 2025-08-21 at 2 52 49 PM" src="https://github.com/user-attachments/assets/5cdaf4b4-073b-4626-875b-5775c812b602" />
 
-Each GL home directory has a memory limit of 80 GB so they recommend you only store temporary files in your home directory. You can check how much space you have available in your home directory using the following command: `home-quota -u riritani` 
-<img width="620" height="31" alt="Screenshot 2025-08-21 at 3 00 17 PM" src="https://github.com/user-attachments/assets/672b045d-11da-4379-8654-76db509ff393" />
+* (use `sreport -help` command for more info or go to [sreport documentation](https://slurm.schedmd.com/sreport.html)
+
+* Example of accessing total utilization by user (from specified start date): 
+
+* <img width="622" height="148" alt="Screenshot 2025-08-21 at 2 57 15 PM" src="https://github.com/user-attachments/assets/2668b1b9-29a6-48ac-a115-cc91d7abda49" />
+
+* Each GL home directory has a memory limit of 80 GB so they recommend you only store temporary files in your home directory. You can check how much space you have available in your home directory using the following command: `home-quota -u riritani` 
+
+* <img width="620" height="31" alt="Screenshot 2025-08-21 at 3 00 17 PM" src="https://github.com/user-attachments/assets/672b045d-11da-4379-8654-76db509ff393" />
 
 [Resource Management Portal](https://portal.arc.umich.edu/projects)
+
 * You can also track research usage across platforms (Armis2, GreatLakes, Lighthouse) and Storage (Data Den, Turbo) for the Advanced Research Computing (ARC) admin groups you are a part of using the Research Management Portal (RMP). 
- * Note: Only project admin will be able to allocate resources but you can still monitor it as a member of the group.
+    * Note: Only project admin will be able to allocate resources but you can still monitor it as a member of the group.
 
-[Slu
-<img width="685" height="355" alt="Screenshot 2025-08-21 at 3 05 34 PM" src="https://github.com/user-attachments/assets/d6d6612e-a029-4df8-906c-6817302631d6" />
-rm User Guide](https://documentation.its.umich.edu/arc-hpc/slurm-user-guide)
-The following information is also available [here](https://documentation.its.umich.edu/node/5079). 
-There is supplemental information on Slurm Compute Resources and Accounting [here](https://docs.google.com/document/d/1NUZLtSXEwwUkyxp-2RkPMYEMsWJCYHmlyAklzSQQM4g/edit?tab=t.0).
+[Slurm User Guide](https://documentation.its.umich.edu/arc-hpc/slurm-user-guide)
+* The following information is also available [here](https://documentation.its.umich.edu/node/5079). 
+* There is supplemental information on Slurm Compute Resources and Accounting [here](https://docs.google.com/document/d/1NUZLtSXEwwUkyxp-2RkPMYEMsWJCYHmlyAklzSQQM4g/edit?tab=t.0).
 
-This will give you a better idea of how many resources you should be requesting for different tasks. 
+* <img width="685" height="355" alt="Screenshot 2025-08-21 at 3 05 34 PM" src="https://github.com/user-attachments/assets/31adf16e-fe66-4b22-935e-b834429ae739" />
 
-Example output: 
-<img width="586" height="360" alt="Screenshot 2025-08-21 at 3 05 59 PM" src="https://github.com/user-attachments/assets/89c6a23c-2e71-4cb2-a434-bb765ba932fe" />
+* This will give you a better idea of how many resources you should be requesting for different tasks. 
+
+* Example output: 
+* <img width="586" height="360" alt="Screenshot 2025-08-21 at 3 05 59 PM" src="https://github.com/user-attachments/assets/89c6a23c-2e71-4cb2-a434-bb765ba932fe" />
