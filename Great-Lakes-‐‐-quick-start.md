@@ -53,7 +53,7 @@ It is useful to track the amount of resources being used on computing platforms 
 
 [Slurm User Guide](https://documentation.its.umich.edu/arc-hpc/slurm-user-guide)
 * The following information is also available [here](https://documentation.its.umich.edu/node/5079). 
-* There is supplemental information on Slurm Compute Resources and Accounting [here](https://docs.google.com/document/d/1NUZLtSXEwwUkyxp-2RkPMYEMsWJCYHmlyAklzSQQM4g/edit?tab=t.0).
+* There is supplemental information on Slurm Compute Resources and Accounting [here](https://documentation.its.umich.edu/node/5111).
 
 * <img width="685" height="355" alt="Screenshot 2025-08-21 at 3 05 34 PM" src="https://github.com/user-attachments/assets/31adf16e-fe66-4b22-935e-b834429ae739" />
 
