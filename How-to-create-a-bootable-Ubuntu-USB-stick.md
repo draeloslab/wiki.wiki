@@ -9,6 +9,8 @@ Requirements:
 3. Launch the application 
 
 # ISO and USB selection
+Follow this [Ubuntu Guide](https://ubuntu.com/tutorials/create-a-usb-stick-on-ubuntu#3-launch-startup-disk-creator) which basically says: 
+
 When launched, Startup Disk Creator will automatically search for ISO files in your _Downloads_ folder, so leave it there. Both your ISO file and the correct USB device have likely been detected. If not, use the "Other" button to locate the correct file and USB device you want to use.
 Click **Makeup Startup Disk** to start the process.  
 You'll be asked to confirm your USB device before the process starts. After confirming, the writing process will start.
