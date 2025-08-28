@@ -39,12 +39,13 @@ ssh-keygen -t ed25519 -f $FILE -C $EMAIL
 # when it asks for a passphrase, just hit 'enter'
 
 $PUBKEY = Get-Content -Path "$FILE.pub" | Out-String
-ssh $REMOTE "mkdir -p ~/.ssh; echo '$PUBKEY' >> ~/.ssh/authorized_keys"
 
 $CONFIG_ENTRY | Add-Content -Path $HOME\.ssh\config -Encoding utf8NoBOM
+
 ## If config file does not already exist: 
 ## $CONTENTS | Out-File -FilePath $HOME\.ssh\config -Encoding utf8NoBOM
 
+ssh $REMOTE "mkdir -p ~/.ssh; echo '$PUBKEY' >> ~/.ssh/authorized_keys"
 # To connect to the remote:
 ssh $REMOTE
 
