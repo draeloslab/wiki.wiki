@@ -69,6 +69,8 @@ pip install opencv-python-headless ipywidgets ipython scikit-image scikit-learn 
 
 Also, make sure that the `numpy` version is <2 (`numpy==1.26.4` is fine)
 
+If you are planning on using _plasma_ instead of _redis_, you will need to `pip install pyarrow==9.0.0`
+
 Once you've done that, you'll need to install `CaImAn` into your conda environment:
 
 ```
