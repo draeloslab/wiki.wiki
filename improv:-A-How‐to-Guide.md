@@ -2,7 +2,7 @@ This guide is intended to help set up and run an _improv_ experiment. _improv_ a
 
 ## Setting up environments
 1. Open Terminal
-2. Change the directory to the "Code" directory and run the `improv_setup.sh` script. This will set the necessary Python paths and will activate the _improv_ conda environment.
+2. Change the directory to directory housing all of the repos, I use a "Code" directory and run the `improv_setup.sh` script. This will set the necessary Python paths and will activate the _improv_ conda environment.
 
    
    ![improv setup1](https://github.com/user-attachments/assets/e5c053ea-74df-4cab-bbb9-11deca257a24)
