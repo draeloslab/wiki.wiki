@@ -120,6 +120,8 @@ for address in $(hostname -I); do echo http://$address:$PORT; done
 ```bash
 # on the remote server (you usually only need to do this once per computer)
 sudo apt install openssh-server # this installs and starts the ssh daemon
+sudo service ssh start #/restart
+sudo systemctl status ssh
 
 # these steps are optional
 sudo vi /etc/ssh/sshd_config # (use any editor you like, nano is easy)
