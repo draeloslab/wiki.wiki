@@ -32,7 +32,7 @@ Saving test results:
       * Find the test result id: `phoronix-test-suite list-results`
       * Copy the result html into a folder to reference later: `phoronix-test-suite result-file-to-html <result_id> ~/link/to/save`
 
-While there are many different benchmarking options depending on what components you are interested in, here are some important baseline tests:
+While there are many different benchmarking options depending on what components you are interested in, here are some good baseline tests:
 *   **clpeak** (GPU compute)
       * Install: `phoronix-test-suite install clpeak`
       * Run: `phoronix-test-suite run clpeak`
