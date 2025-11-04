@@ -29,8 +29,8 @@ Running a test:
 
 Saving test results: 
 * After each test, there will be an option to look at the results in a web browser as an html file. After you exit that test, you can save the results:
-      *  Find the test result id: `phoronix-test-suite list-results`
-      *  Copy the result html into a folder to reference later: `phoronix-test-suite result-file-to-html <result_id> ~/link/to/save`
+     * Find the test result id: `phoronix-test-suite list-results`
+     * Copy the result html into a folder to reference later: `phoronix-test-suite result-file-to-html <result_id> ~/link/to/save`
 
 While there are many different benchmarking options depending on what components you are interested in, here are some good baseline tests:
 *   **clpeak** (GPU compute)
