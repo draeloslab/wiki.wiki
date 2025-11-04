@@ -1,4 +1,4 @@
-This tutorial will go through different benchmarking tests that can be completed to evaluate GPU/CPU/memory PC components. 
+This tutorial will go through different benchmarking tests that can be completed to evaluate PC components, mostly CPU and GPU. 
 
 [Here](https://openbenchmarking.org/) is a link to a helpful website with more information on benchmarking and statistics if you want to compare your benchmarking results to public benchmark results.
 
