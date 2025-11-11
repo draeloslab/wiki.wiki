@@ -9,5 +9,6 @@
 |Brontes |Memory: 128 GiB <br> Storage: 2 TB <br> CPU: 32-core i9-14900K <br> GPU: NVIDIA GeForce RTX 4090|Paula (primary, Anjali | BSRB, Burgess Lab
 |Rhea|Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 24-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti|Rio (primary), Xi|NCRC 25-1613|
 |Bennu|Memory: 128 GiB  <br> Storage: 1.8 TB <br> CPU: 24-core i9-13900KF <br> GPU: NVIDIA GeForce RTX 4070 Ti|Anjali (primary), Paula |NCRC 25-1613|
+|Itokawa|Memory: 128 GiB  <br> Storage: 2 TB <br> CPU: 24-core i9-14900K <br> GPU: NVIDIA GeForce RTX 5060 Ti|Rachel (primary) |NCRC 25-1603|
 
 GPU benchmark: possibly run `glxgears`? See [this](https://askubuntu.com/a/1046817) post. Note that this is not a true benchmark.
