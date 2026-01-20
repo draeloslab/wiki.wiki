@@ -11,6 +11,7 @@ Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0
 * [SSH, X11 forwarding, and remote Jupyter notebooks](https://github.com/draeloslab/wiki/wiki/SSH,-X11-forwarding,-and-remote-Jupyter-notebooks)
 * [Great lakes (computing cluster) quick start](https://github.com/draeloslab/wiki/wiki/Great-Lakes-%E2%80%90%E2%80%90-quick-start)
 * [Hardware benchmarking for Linux](https://github.com/draeloslab/wiki/wiki/Hardware-benchmarking-for-Linux)
+* [Uploading Data to Turbo]
 
 **Research**
 * [improv: a software for adaptive experiments](https://github.com/draeloslab/wiki/wiki/improv)
