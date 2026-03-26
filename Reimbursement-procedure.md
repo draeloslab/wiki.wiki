@@ -1,1 +1,0 @@
-This is a page for reimbursement methods and tips.
