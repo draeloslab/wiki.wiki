@@ -20,7 +20,7 @@ Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0
 * [Visual Stim Preliminary Data](https://github.com/draeloslab/wiki/wiki/Visual-Stim-Preliminary-Data-Analysis)
 
 **Equipment**
-* [Incubator (Isotemp) - Usage](https://github.com/draeloslab/wiki/wiki/Incubator-%E2%80%90%E2%80%90-Isotemp)
+* [Zebrafish Incubator & Monitoring System](https://github.com/draeloslab/wiki/wiki/Zebrafish-Incubator-&-Monitoring-System)
 * [Microscope (Leica) ‐ Usage
 ](https://github.com/draeloslab/wiki/wiki/Microscope-Leica-%E2%80%90-Installation-and-Usage)
 * [3D Printer (Ultimaker S5) ‐ Assembly and Usage](https://github.com/draeloslab/wiki/wiki/Ultimaker-S5-%E2%80%90-Assembly-and-Usage)
