@@ -1,4 +1,6 @@
 # Travel & Reimbursement Guide
+Guide for travel & reimbursement with tips and tricks. Subject to change, so be mindful! But TLDR: always try to submit requests BEFORE travel. 
+
 ## Before booking anything
 Required before spending:
 * Pre-approval is needed before any travel or registration
