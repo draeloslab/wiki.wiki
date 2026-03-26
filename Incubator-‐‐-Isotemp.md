@@ -3,10 +3,9 @@ Product Description: Isotemp Peltier Low Temparature Incubator -- 178L 120V
 ## Instruction Manual
 Find the Instruction Manual [here](https://drive.google.com/file/d/1UVm5WWrkpjynBZwG1FqhVpfHOVwE4rQg/view?usp=drive_link)
 
-
 ## Incubator Monitoring System
 
-A monitoring system for continuously tracking incubator temperature via RS-232 serial communication on _lentis_. This sytem logs hourly temperature readings to a monthly CSV file and will place an automated phone call when the temperature goes outside a threshold or there is a suspected power loss.
+See the [zebrafish-monitoring Github repo](https://github.com/draeloslab/zebrafish-monitoring) to see the code for the monitoring system for continuously tracking incubator temperature via RS-232 serial communication on _lentis_. This sytem logs hourly temperature readings to a monthly CSV file and will place an automated phone call when the temperature goes outside a threshold or there is a suspected power loss.
 
 ### Editing `config.py`
 Edit the `config.py` to set the:
