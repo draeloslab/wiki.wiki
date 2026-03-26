@@ -27,4 +27,4 @@ Welcome to the Draelos Lab wiki! [Here](https://drive.google.com/drive/folders/0
 * [PC Build Guide](https://github.com/draeloslab/wiki/wiki/PC-Build-Guide)
 
 **Reimbursement**
- * Conference Traveling
+ * [Travel & Reimbursement Guide](https://github.com/draeloslab/wiki/wiki/Travel-&-Reimbursement-Guide)
