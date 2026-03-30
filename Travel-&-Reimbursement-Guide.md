@@ -1,4 +1,3 @@
-# Travel & Reimbursement Guide
 Guide for travel & reimbursement with tips and tricks. Subject to change, so be mindful! But TLDR: always try to submit requests BEFORE travel. 
 
 ## Before booking anything
@@ -54,7 +53,7 @@ Required before spending:
 * If you received a Rackham travel grant, note it as a negative amount (-$) in OPS
 * If you end up owing money, confirm with Becky and then write a check to her
 
-## Major Takeways
+## Major Takeaways
 * Submit everything well in advance of deadlines
 * Always use the admin assistants, like Becky
 * Watch your emails!!
