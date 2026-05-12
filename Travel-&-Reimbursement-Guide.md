@@ -11,7 +11,7 @@ Required before spending:
        * “At-a-glance” conference schedule
        * Full conference name 
    * Booking rules
-       * Flights must be booked through [Collegiate Travel Planner (CTP)](https://us.ctmsmart.com/)
+       * It is preferred that flights are booked through [Collegiate Travel Planner (CTP)](https://us.ctmsmart.com/)
        * Hotels > AirBnBs
            * AirBnBs are not recommended because:
                 * They can be cancelled last minute
