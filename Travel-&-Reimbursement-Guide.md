@@ -53,6 +53,19 @@ Required before spending:
 * If you received a Rackham travel grant, note it as a negative amount (-$) in OPS
 * If you end up owing money, confirm with Becky and then write a check to her
 
+## Hosting
+* File on OPS before event 
+* You will need to fill out a [Hosting Attendance Spreadsheet](https://github.com/user-attachments/files/29813068/hosting_template.xlsx) and upload it to OPS along with your receipt
+* NOTE: if purchasing alcohol, you will need a separate receipt
+for alcohol purchases 
+* Spending limits: 
+   * Breakfast: $30/person (tax & tip included) 
+   * Lunch: $50/person (tax & tip included) 
+   * Dinner: $80/person (tax & tip included) 
+   * Alcohol: $20/person (tax & tip included) (will require BME pre-approval)
+   * Refreshments/Snacks: $30/person (tax & tip included) 
+* Update and submit OPS request after event
+
 ## Major Takeaways
 * Submit everything well in advance of deadlines
 * Always use the admin assistants, like Becky
